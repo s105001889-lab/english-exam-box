@@ -19,6 +19,7 @@
   let gradingView = null; // { examId, answers, score, correct, total, stars, starDelta, filter }
   let speechErrorMsg = "";
   let justRevealedDraw = false;
+  let openNotes = new Set(); // question IDs whose 單字與文法解析 panel is expanded (graded review only)
   let toastTimer = null;
 
   function defaultPersisted() {
@@ -364,6 +365,93 @@
     `;
   }
 
+  const REPORT_EMAIL = "squareboathouse72+exam@mail.grokbot.com";
+
+  function buildReportSummary(exam, gv) {
+    const catLines = CATEGORIES.map((cat) => {
+      const qs = exam.questions.filter((q) => q.category === cat);
+      const ok = qs.filter((q) => gv.answers[q.id] === q.answer).length;
+      return `- ${cat}：${ok} / ${qs.length}`;
+    });
+    const wrongNums = exam.questions
+      .filter((q) => gv.answers[q.id] !== q.answer)
+      .map((q) => q.id);
+    return [
+      `考卷：${exam.title}（${exam.id}）`,
+      `分數：${gv.score} 分（答對 ${gv.correct}/${gv.total} 題｜${gv.stars}★）`,
+      "分類表現：",
+      ...catLines,
+      `錯題題號：${wrongNums.length ? wrongNums.join("、") : "無"}`
+    ].join("\n");
+  }
+
+  function buildReportMailto(exam, gv) {
+    const subject = `英文考卷成績回報｜${exam.id}（${gv.score}分）`;
+    return `mailto:${REPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildReportSummary(exam, gv))}`;
+  }
+
+  function copyTextFallback(text) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+
+  function renderNotesPanel(q) {
+    const vocab = Array.isArray(q.vocabNotes) ? q.vocabNotes.filter((v) => v && v.word && v.meaning) : [];
+    const grammar = typeof q.grammarNote === "string" ? q.grammarNote.trim() : "";
+    if (vocab.length === 0 && !grammar) return "";
+    const open = openNotes.has(q.id);
+    const panelId = `notes-panel-${q.id}`;
+    const vocabHtml = vocab
+      .map(
+        (v) => `
+          <li class="vocab-item">
+            <span class="vocab-word">${escapeHtml(v.word)}</span>
+            ${v.pos ? `<span class="vocab-pos">${escapeHtml(v.pos)}</span>` : ""}
+            <span class="vocab-meaning">${escapeHtml(v.meaning)}</span>
+          </li>
+        `
+      )
+      .join("");
+    return `
+      <div class="notes-wrap">
+        <button type="button" class="notes-toggle${open ? " open" : ""}" data-action="toggle-notes" data-qid="${q.id}" aria-expanded="${open}" aria-controls="${panelId}">
+          <span>單字與文法解析</span>
+          <span class="notes-caret" aria-hidden="true">${open ? "▴" : "▾"}</span>
+        </button>
+        <div class="notes-collapse${open ? " open" : ""}" id="${panelId}">
+          <div class="notes-inner"${open ? "" : ' aria-hidden="true"'}>
+            <div class="notes-body">
+              ${
+                vocab.length
+                  ? `<h4 class="notes-heading">單字意思</h4>
+                     <ul class="vocab-list">${vocabHtml}</ul>`
+                  : ""
+              }
+              ${
+                grammar
+                  ? `<h4 class="notes-heading">這句的文法</h4>
+                     <p class="grammar-note">${escapeHtml(grammar)}</p>`
+                  : ""
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
   function renderGradedView(exam, gv) {
     const spendable = getSpendableStars();
     const catStats = CATEGORIES.map((cat) => {
@@ -428,6 +516,7 @@
                     <p><strong>中文翻譯：</strong>${escapeHtml(q.translation)}</p>
                     <p><strong>解析：</strong>${escapeHtml(q.explanation)}</p>
                   </div>
+                  ${renderNotesPanel(q)}
                 </article>
               `;
             })
@@ -443,7 +532,15 @@
 
           <div class="cat-bars">${barsHtml}</div>
 
-          <div class="btn-row" style="margin-top:18px;flex-direction:column;">
+          <div class="report-block">
+            <div class="report-row">
+              <a class="btn btn-accent-outline" href="${escapeHtml(buildReportMailto(exam, gv))}">✉ 一鍵寄信回報成績</a>
+              <button type="button" class="btn" data-action="copy-report">複製成績摘要</button>
+            </div>
+            <p class="report-caption">按寄出後會自動收到你的成績，隔天 8 點就會依弱項調整新考卷；若沒設定郵件 App，也可以點「複製成績摘要」貼回聊天室。</p>
+          </div>
+
+          <div class="btn-row" style="margin-top:14px;flex-direction:column;">
             ${
               spendable >= STARS_PER_DRAW
                 ? `<button type="button" class="btn btn-gold btn-full" data-action="go-box">前往礦石收納盒抽盲盒（可抽 ${Math.floor(spendable / STARS_PER_DRAW)} 次）</button>`
@@ -856,9 +953,40 @@
         const qid = Number(target.dataset.qid);
         const opt = Number(target.dataset.opt);
         const draft = getDraftAnswers(exam.id);
-        draft[qid] = opt;
+        if (draft[qid] === opt) {
+          // 點第二次：取消選擇
+          delete draft[qid];
+        } else {
+          draft[qid] = opt;
+        }
         saveState(true);
         render();
+        break;
+      }
+      case "toggle-notes": {
+        // Only available inside the graded review; never rendered before grading.
+        if (!gradingView) return;
+        const qid = Number(target.dataset.qid);
+        const open = !openNotes.has(qid);
+        if (open) openNotes.add(qid);
+        else openNotes.delete(qid);
+        const btn = target.closest(".notes-toggle");
+        const wrap = btn ? btn.parentElement : null;
+        const panel = wrap ? wrap.querySelector(".notes-collapse") : null;
+        if (btn && panel) {
+          btn.classList.toggle("open", open);
+          btn.setAttribute("aria-expanded", String(open));
+          const caret = btn.querySelector(".notes-caret");
+          if (caret) caret.textContent = open ? "▴" : "▾";
+          panel.classList.toggle("open", open);
+          const inner = panel.querySelector(".notes-inner");
+          if (inner) {
+            if (open) inner.removeAttribute("aria-hidden");
+            else inner.setAttribute("aria-hidden", "true");
+          }
+        } else {
+          render();
+        }
         break;
       }
       case "toggle-trans": {
@@ -935,11 +1063,29 @@
         }
         break;
       }
+      case "copy-report": {
+        if (!exam || !gradingView) return;
+        const summary = buildReportSummary(exam, gradingView);
+        // Run the synchronous fallback first, while the tap's user activation is still valid
+        // (mobile Safari may reject the async Clipboard API and then also block a late fallback).
+        if (copyTextFallback(summary)) {
+          showToast("已複製成績摘要");
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summary).then(
+            () => showToast("已複製成績摘要"),
+            () => showToast("複製失敗，請手動選取複製")
+          );
+        } else {
+          showToast("複製失敗，請手動選取複製");
+        }
+        break;
+      }
       case "retake-exam": {
         if (!exam) return;
         state.draftAnswers[exam.id] = {};
         state.draftIndex[exam.id] = 0;
         revealedTranslations.clear();
+        openNotes.clear();
         gradingView = null;
         saveState(true);
         window.scrollTo({ top: 0 });
@@ -978,6 +1124,7 @@
           currentExamId = id;
           gradingView = null;
           revealedTranslations.clear();
+        openNotes.clear();
           activeTab = "exam";
           render();
           await ensureExamLoaded(id);
@@ -1074,6 +1221,7 @@
         gradingView = null;
         justRevealedDraw = false;
         revealedTranslations.clear();
+        openNotes.clear();
         applyTheme();
         saveState(true);
         render();
@@ -1088,6 +1236,7 @@
       currentExamId = e.target.value;
       gradingView = null;
       revealedTranslations.clear();
+        openNotes.clear();
       render();
       await ensureExamLoaded(currentExamId);
       render();

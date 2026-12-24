@@ -18,7 +18,55 @@
       "answer": 1,
       "translation": "A：「不好意思，請問這杯冰拿鐵多少錢？」 B：「四美元。」",
       "explanation": "How much 詢問價格，最適合的回答是金額 It is four dollars.",
-      "speakText": "Excuse me, how much is this iced latte?"
+      "speakText": "Excuse me, how much is this iced latte?",
+      "vocabNotes": [
+        {
+          "word": "excuse me",
+          "pos": "phr.",
+          "meaning": "不好意思；請問"
+        },
+        {
+          "word": "how much",
+          "pos": "phr.",
+          "meaning": "多少錢"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是"
+        },
+        {
+          "word": "this",
+          "pos": "pron.",
+          "meaning": "這個"
+        },
+        {
+          "word": "iced",
+          "pos": "adj.",
+          "meaning": "加冰的"
+        },
+        {
+          "word": "latte",
+          "pos": "n.",
+          "meaning": "拿鐵咖啡"
+        },
+        {
+          "word": "it",
+          "pos": "pron.",
+          "meaning": "它"
+        },
+        {
+          "word": "four",
+          "pos": "num.",
+          "meaning": "四"
+        },
+        {
+          "word": "dollars",
+          "pos": "n.",
+          "meaning": "美元"
+        }
+      ],
+      "grammarNote": "How much 用來詢問價格，回答時常用 It is + 金額（It is four dollars.）來說明價格。"
     },
     {
       "id": 2,
@@ -33,7 +81,55 @@
       "answer": 3,
       "translation": "A：「請問您的書需要袋子嗎？」 B：「不用了，謝謝，我自己有帶。」",
       "explanation": "Would you like...? 是禮貌詢問需要與否，婉拒時用 No, thanks. 並補充原因最自然。",
-      "speakText": "Would you like a bag for your books?"
+      "speakText": "Would you like a bag for your books?",
+      "vocabNotes": [
+        {
+          "word": "would you like",
+          "pos": "phr.",
+          "meaning": "你想要…嗎？（禮貌詢問）"
+        },
+        {
+          "word": "bag",
+          "pos": "n.",
+          "meaning": "袋子"
+        },
+        {
+          "word": "for",
+          "pos": "prep.",
+          "meaning": "給…用的"
+        },
+        {
+          "word": "your",
+          "pos": "pron.",
+          "meaning": "你的"
+        },
+        {
+          "word": "books",
+          "pos": "n.",
+          "meaning": "書（複數）"
+        },
+        {
+          "word": "no",
+          "pos": "adv.",
+          "meaning": "不"
+        },
+        {
+          "word": "thanks",
+          "pos": "n.",
+          "meaning": "謝謝"
+        },
+        {
+          "word": "have",
+          "pos": "v.",
+          "meaning": "有"
+        },
+        {
+          "word": "my own",
+          "pos": "phr.",
+          "meaning": "我自己的"
+        }
+      ],
+      "grammarNote": "Would you like ...? 是禮貌的提議句型。婉拒時常用 No, thanks.，後面可再補充理由 I have my own."
     },
     {
       "id": 3,
@@ -48,7 +144,50 @@
       "answer": 0,
       "translation": "A：「火車幾點出發？」 B：「大約十五分鐘後。」",
       "explanation": "What time 問時間，In about fifteen minutes. 表示「大約十五分鐘後」。",
-      "speakText": "What time does the train leave?"
+      "speakText": "What time does the train leave?",
+      "vocabNotes": [
+        {
+          "word": "what time",
+          "pos": "phr.",
+          "meaning": "幾點"
+        },
+        {
+          "word": "does",
+          "pos": "v.",
+          "meaning": "助動詞（第三人稱單數疑問句用）"
+        },
+        {
+          "word": "train",
+          "pos": "n.",
+          "meaning": "火車"
+        },
+        {
+          "word": "leave",
+          "pos": "v.",
+          "meaning": "離開、出發"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在…之後"
+        },
+        {
+          "word": "about",
+          "pos": "adv.",
+          "meaning": "大約"
+        },
+        {
+          "word": "fifteen",
+          "pos": "num.",
+          "meaning": "十五"
+        },
+        {
+          "word": "minutes",
+          "pos": "n.",
+          "meaning": "分鐘"
+        }
+      ],
+      "grammarNote": "What time ...? 詢問時間。does 是第三人稱單數的助動詞，後面的動詞 leave 要用原形。In about fifteen minutes. 表示「大約十五分鐘後」。"
     },
     {
       "id": 4,
@@ -63,7 +202,55 @@
       "answer": 2,
       "translation": "A：「非常謝謝你幫我搬這個箱子。」 B：「不客氣！很樂意幫忙。」",
       "explanation": "回應別人的感謝時，使用 You're welcome! Happy to help. 最自然親切。",
-      "speakText": "Thank you so much for helping me carry this box."
+      "speakText": "Thank you so much for helping me carry this box.",
+      "vocabNotes": [
+        {
+          "word": "thank you",
+          "pos": "phr.",
+          "meaning": "謝謝你"
+        },
+        {
+          "word": "so much",
+          "pos": "phr.",
+          "meaning": "非常"
+        },
+        {
+          "word": "for",
+          "pos": "prep.",
+          "meaning": "為了"
+        },
+        {
+          "word": "helping",
+          "pos": "v.",
+          "meaning": "幫忙（動名詞）"
+        },
+        {
+          "word": "carry",
+          "pos": "v.",
+          "meaning": "搬、拿"
+        },
+        {
+          "word": "box",
+          "pos": "n.",
+          "meaning": "箱子"
+        },
+        {
+          "word": "you're welcome",
+          "pos": "phr.",
+          "meaning": "不客氣"
+        },
+        {
+          "word": "happy",
+          "pos": "adj.",
+          "meaning": "樂意的"
+        },
+        {
+          "word": "help",
+          "pos": "v.",
+          "meaning": "幫忙"
+        }
+      ],
+      "grammarNote": "Thank you for + 動名詞／名詞，表示「謝謝你做了…」。別人道謝時，常用 You're welcome! 回應。"
     },
     {
       "id": 5,
@@ -78,7 +265,50 @@
       "answer": 1,
       "translation": "A：「現在外面天氣如何？」 B：「出太陽，而且有一點風。」",
       "explanation": "詢問天氣用 It is + 天氣形容詞回答。",
-      "speakText": "How is the weather outside right now?"
+      "speakText": "How is the weather outside right now?",
+      "vocabNotes": [
+        {
+          "word": "how",
+          "pos": "adv.",
+          "meaning": "如何、怎樣"
+        },
+        {
+          "word": "weather",
+          "pos": "n.",
+          "meaning": "天氣"
+        },
+        {
+          "word": "outside",
+          "pos": "adv.",
+          "meaning": "外面"
+        },
+        {
+          "word": "right now",
+          "pos": "phr.",
+          "meaning": "現在"
+        },
+        {
+          "word": "sunny",
+          "pos": "adj.",
+          "meaning": "晴朗的"
+        },
+        {
+          "word": "and",
+          "pos": "conj.",
+          "meaning": "和"
+        },
+        {
+          "word": "a little",
+          "pos": "phr.",
+          "meaning": "有點"
+        },
+        {
+          "word": "windy",
+          "pos": "adj.",
+          "meaning": "有風的"
+        }
+      ],
+      "grammarNote": "How is the weather? 用來詢問天氣，回答常用 It is + 天氣形容詞，例如 It is sunny."
     },
     {
       "id": 6,
@@ -93,7 +323,60 @@
       "answer": 0,
       "translation": "A：「請問你可以說慢一點嗎？」 B：「當然可以，我再說一次。」",
       "explanation": "回應禮貌請求 Could you...? 時，用 Of course. 答應並主動重說一次最合適。",
-      "speakText": "Could you speak a little more slowly, please?"
+      "speakText": "Could you speak a little more slowly, please?",
+      "vocabNotes": [
+        {
+          "word": "could you",
+          "pos": "phr.",
+          "meaning": "你可以…嗎？（禮貌請求）"
+        },
+        {
+          "word": "speak",
+          "pos": "v.",
+          "meaning": "說話"
+        },
+        {
+          "word": "slowly",
+          "pos": "adv.",
+          "meaning": "慢慢地"
+        },
+        {
+          "word": "more slowly",
+          "pos": "phr.",
+          "meaning": "更慢一點"
+        },
+        {
+          "word": "please",
+          "pos": "adv.",
+          "meaning": "請"
+        },
+        {
+          "word": "of course",
+          "pos": "phr.",
+          "meaning": "當然"
+        },
+        {
+          "word": "let me",
+          "pos": "phr.",
+          "meaning": "讓我"
+        },
+        {
+          "word": "say",
+          "pos": "v.",
+          "meaning": "說"
+        },
+        {
+          "word": "that",
+          "pos": "pron.",
+          "meaning": "那件事"
+        },
+        {
+          "word": "again",
+          "pos": "adv.",
+          "meaning": "再一次"
+        }
+      ],
+      "grammarNote": "Could you ...? 是禮貌的請求句型，could 後面的動詞用原形。slowly 是副詞，用來修飾動詞 speak。"
     },
     {
       "id": 7,
@@ -108,7 +391,50 @@
       "answer": 3,
       "translation": "A：「請問最近的捷運站在哪裡？」 B：「直走，到轉角向左轉。」",
       "explanation": "Where 詢問地點與方向，Go straight and turn left... 是常見的指路說法。",
-      "speakText": "Where is the nearest subway station?"
+      "speakText": "Where is the nearest subway station?",
+      "vocabNotes": [
+        {
+          "word": "where",
+          "pos": "adv.",
+          "meaning": "哪裡"
+        },
+        {
+          "word": "nearest",
+          "pos": "adj.",
+          "meaning": "最近的"
+        },
+        {
+          "word": "subway",
+          "pos": "n.",
+          "meaning": "地鐵"
+        },
+        {
+          "word": "station",
+          "pos": "n.",
+          "meaning": "車站"
+        },
+        {
+          "word": "go straight",
+          "pos": "phr.",
+          "meaning": "直走"
+        },
+        {
+          "word": "turn left",
+          "pos": "phr.",
+          "meaning": "左轉"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在"
+        },
+        {
+          "word": "corner",
+          "pos": "n.",
+          "meaning": "轉角"
+        }
+      ],
+      "grammarNote": "Where is ...? 詢問地點，問路時回答常用祈使句指示方向，例如 Go straight and turn left ..."
     },
     {
       "id": 8,
@@ -123,7 +449,50 @@
       "answer": 2,
       "translation": "A：「請問準備好點餐了，還是需要再等幾分鐘？」 B：「可以再給我們五分鐘嗎？」",
       "explanation": "餐廳點餐情境中，請服務生稍候常用 Could we have five more minutes, please?",
-      "speakText": "Are you ready to order, or do you need a few more minutes?"
+      "speakText": "Are you ready to order, or do you need a few more minutes?",
+      "vocabNotes": [
+        {
+          "word": "are you ready",
+          "pos": "phr.",
+          "meaning": "你準備好了嗎"
+        },
+        {
+          "word": "order",
+          "pos": "v.",
+          "meaning": "點餐"
+        },
+        {
+          "word": "or",
+          "pos": "conj.",
+          "meaning": "或者"
+        },
+        {
+          "word": "need",
+          "pos": "v.",
+          "meaning": "需要"
+        },
+        {
+          "word": "a few",
+          "pos": "phr.",
+          "meaning": "幾個"
+        },
+        {
+          "word": "more",
+          "pos": "adj.",
+          "meaning": "更多的"
+        },
+        {
+          "word": "could we",
+          "pos": "phr.",
+          "meaning": "我們可以…嗎"
+        },
+        {
+          "word": "have",
+          "pos": "v.",
+          "meaning": "有、擁有"
+        }
+      ],
+      "grammarNote": "Are you ready to + 動詞原形？表示「你準備好做…了嗎？」。to order 是不定詞，表示「要點餐」。"
     },
     {
       "id": 9,
@@ -138,7 +507,40 @@
       "answer": 0,
       "translation": "A：「我今天考過駕照了！」 B：「恭喜你！真是太棒的消息了。」",
       "explanation": "聽到對方分享好消息，用 Congratulations! 表達祝賀。",
-      "speakText": "I passed my driving test today!"
+      "speakText": "I passed my driving test today!",
+      "vocabNotes": [
+        {
+          "word": "passed",
+          "pos": "v.",
+          "meaning": "通過（過去式）"
+        },
+        {
+          "word": "driving test",
+          "pos": "n.",
+          "meaning": "駕照考試"
+        },
+        {
+          "word": "today",
+          "pos": "n.",
+          "meaning": "今天"
+        },
+        {
+          "word": "congratulations",
+          "pos": "n.",
+          "meaning": "恭喜"
+        },
+        {
+          "word": "wonderful",
+          "pos": "adj.",
+          "meaning": "很棒的"
+        },
+        {
+          "word": "news",
+          "pos": "n.",
+          "meaning": "消息"
+        }
+      ],
+      "grammarNote": "passed 是 pass 的過去式，表示事情已經發生。聽到別人的好消息時，常用 Congratulations! 恭喜對方。"
     },
     {
       "id": 10,
@@ -153,7 +555,55 @@
       "answer": 1,
       "translation": "A：「不好意思我遲到了，路上交通糟透了。」 B：「沒關係，我們也是剛到。」",
       "explanation": "接受道歉時常說 That's okay. 或 No worries. 來安撫對方。",
-      "speakText": "I am sorry I am late. The traffic was terrible."
+      "speakText": "I am sorry I am late. The traffic was terrible.",
+      "vocabNotes": [
+        {
+          "word": "sorry",
+          "pos": "adj.",
+          "meaning": "抱歉的"
+        },
+        {
+          "word": "late",
+          "pos": "adj.",
+          "meaning": "遲到的"
+        },
+        {
+          "word": "traffic",
+          "pos": "n.",
+          "meaning": "交通"
+        },
+        {
+          "word": "was",
+          "pos": "v.",
+          "meaning": "是（過去式）"
+        },
+        {
+          "word": "terrible",
+          "pos": "adj.",
+          "meaning": "糟糕的"
+        },
+        {
+          "word": "okay",
+          "pos": "adj.",
+          "meaning": "沒關係的"
+        },
+        {
+          "word": "just",
+          "pos": "adv.",
+          "meaning": "剛剛"
+        },
+        {
+          "word": "got here",
+          "pos": "phr.",
+          "meaning": "到這裡（get 的過去式）"
+        },
+        {
+          "word": "too",
+          "pos": "adv.",
+          "meaning": "也"
+        }
+      ],
+      "grammarNote": "was 是 is 的過去式。got 是 get 的過去式，We just got here 表示「我們也剛到」。"
     },
     {
       "id": 11,
@@ -168,7 +618,50 @@
       "answer": 2,
       "translation": "A：「請問這裡可以刷信用卡嗎？」 B：「可以，我們收信用卡和行動支付。」",
       "explanation": "詢問付款方式，回答 accept cards（接受刷卡）最準確。",
-      "speakText": "Can I pay by credit card here?"
+      "speakText": "Can I pay by credit card here?",
+      "vocabNotes": [
+        {
+          "word": "can I",
+          "pos": "phr.",
+          "meaning": "我可以…嗎"
+        },
+        {
+          "word": "pay",
+          "pos": "v.",
+          "meaning": "付款"
+        },
+        {
+          "word": "by",
+          "pos": "prep.",
+          "meaning": "用（某種方式）"
+        },
+        {
+          "word": "credit card",
+          "pos": "n.",
+          "meaning": "信用卡"
+        },
+        {
+          "word": "here",
+          "pos": "adv.",
+          "meaning": "這裡"
+        },
+        {
+          "word": "accept",
+          "pos": "v.",
+          "meaning": "接受"
+        },
+        {
+          "word": "cards",
+          "pos": "n.",
+          "meaning": "卡片（複數）"
+        },
+        {
+          "word": "mobile pay",
+          "pos": "n.",
+          "meaning": "行動支付"
+        }
+      ],
+      "grammarNote": "by + 付款方式 表示「用…付款」，例如 by credit card。Can I ...? 用來詢問是否可以做某事。"
     },
     {
       "id": 12,
@@ -183,7 +676,50 @@
       "answer": 3,
       "translation": "A：「你週末通常都做什麼？」 B：「我通常會看電影或找朋友。」",
       "explanation": "問習慣與日常活動，用現在簡單式描述週末常做的事。",
-      "speakText": "What do you usually do on weekends?"
+      "speakText": "What do you usually do on weekends?",
+      "vocabNotes": [
+        {
+          "word": "what",
+          "pos": "pron.",
+          "meaning": "什麼"
+        },
+        {
+          "word": "usually",
+          "pos": "adv.",
+          "meaning": "通常"
+        },
+        {
+          "word": "do",
+          "pos": "v.",
+          "meaning": "做"
+        },
+        {
+          "word": "on weekends",
+          "pos": "phr.",
+          "meaning": "在週末"
+        },
+        {
+          "word": "watch",
+          "pos": "v.",
+          "meaning": "看"
+        },
+        {
+          "word": "movies",
+          "pos": "n.",
+          "meaning": "電影（複數）"
+        },
+        {
+          "word": "visit",
+          "pos": "v.",
+          "meaning": "拜訪"
+        },
+        {
+          "word": "friends",
+          "pos": "n.",
+          "meaning": "朋友（複數）"
+        }
+      ],
+      "grammarNote": "What do you usually do ...? 詢問習慣。usually 是頻率副詞，通常放在一般動詞前面（I usually watch ...）。"
     },
     {
       "id": 13,
@@ -198,7 +734,55 @@
       "answer": 1,
       "translation": "A：「你介意把窗戶打開嗎？這裡面有點熱。」 B：「一點也不介意，我現在就開。」",
       "explanation": "Would you mind...? 問「你介意嗎」，答應時要說 Not at all.（完全不介意）。",
-      "speakText": "Would you mind opening the window? It is a bit warm in here."
+      "speakText": "Would you mind opening the window? It is a bit warm in here.",
+      "vocabNotes": [
+        {
+          "word": "would you mind",
+          "pos": "phr.",
+          "meaning": "你介意…嗎"
+        },
+        {
+          "word": "opening",
+          "pos": "v.",
+          "meaning": "打開（動名詞）"
+        },
+        {
+          "word": "window",
+          "pos": "n.",
+          "meaning": "窗戶"
+        },
+        {
+          "word": "a bit",
+          "pos": "phr.",
+          "meaning": "有點"
+        },
+        {
+          "word": "warm",
+          "pos": "adj.",
+          "meaning": "溫暖的、悶熱的"
+        },
+        {
+          "word": "in here",
+          "pos": "phr.",
+          "meaning": "在這裡面"
+        },
+        {
+          "word": "not at all",
+          "pos": "phr.",
+          "meaning": "一點也不（介意）"
+        },
+        {
+          "word": "will",
+          "pos": "v.",
+          "meaning": "將會"
+        },
+        {
+          "word": "right now",
+          "pos": "phr.",
+          "meaning": "現在立刻"
+        }
+      ],
+      "grammarNote": "Would you mind + 動名詞（opening）？用來禮貌請求。回答 Not at all. 表示「不介意」，也就是願意幫忙。"
     },
     {
       "id": 14,
@@ -213,7 +797,45 @@
       "answer": 0,
       "translation": "A：「請問我可以試穿這件外套的 M 號嗎？」 B：「當然，試衣間就在那邊。」",
       "explanation": "try ... on 是「試穿」，fitting room 是「試衣間」，為服飾店常見對話。",
-      "speakText": "May I try this jacket on in a medium?"
+      "speakText": "May I try this jacket on in a medium?",
+      "vocabNotes": [
+        {
+          "word": "may I",
+          "pos": "phr.",
+          "meaning": "我可以…嗎"
+        },
+        {
+          "word": "try on",
+          "pos": "phr.",
+          "meaning": "試穿"
+        },
+        {
+          "word": "jacket",
+          "pos": "n.",
+          "meaning": "外套"
+        },
+        {
+          "word": "medium",
+          "pos": "n.",
+          "meaning": "中號"
+        },
+        {
+          "word": "sure",
+          "pos": "adv.",
+          "meaning": "當然"
+        },
+        {
+          "word": "fitting room",
+          "pos": "n.",
+          "meaning": "試衣間"
+        },
+        {
+          "word": "right over there",
+          "pos": "phr.",
+          "meaning": "就在那邊"
+        }
+      ],
+      "grammarNote": "try on 是可分動詞片語，受詞是代名詞時要放中間：try it on。May I ...? 是禮貌地詢問許可。"
     },
     {
       "id": 15,
@@ -228,7 +850,40 @@
       "answer": 2,
       "translation": "A：「走到博物館大概要多久？」 B：「從這裡走大概十分鐘。」",
       "explanation": "How long does it take...? 詢問花費的時間，回答 About ten minutes.",
-      "speakText": "How long does it take to walk to the museum?"
+      "speakText": "How long does it take to walk to the museum?",
+      "vocabNotes": [
+        {
+          "word": "how long",
+          "pos": "phr.",
+          "meaning": "多久"
+        },
+        {
+          "word": "take",
+          "pos": "v.",
+          "meaning": "花費（時間）"
+        },
+        {
+          "word": "walk",
+          "pos": "v.",
+          "meaning": "走路"
+        },
+        {
+          "word": "museum",
+          "pos": "n.",
+          "meaning": "博物館"
+        },
+        {
+          "word": "minutes",
+          "pos": "n.",
+          "meaning": "分鐘"
+        },
+        {
+          "word": "from here",
+          "pos": "phr.",
+          "meaning": "從這裡"
+        }
+      ],
+      "grammarNote": "How long does it take to + 動詞原形？詢問做某件事要花多久時間。回答可用 About + 時間。"
     },
     {
       "id": 16,
@@ -243,7 +898,50 @@
       "answer": 3,
       "translation": "A：「下班後要不要一起去吃晚餐？」 B：「聽起來很棒！我們要去哪裡吃？」",
       "explanation": "接受邀約時，Sounds great! 是非常道地自然的口語說法。",
-      "speakText": "Do you want to grab dinner together after work?"
+      "speakText": "Do you want to grab dinner together after work?",
+      "vocabNotes": [
+        {
+          "word": "want",
+          "pos": "v.",
+          "meaning": "想要"
+        },
+        {
+          "word": "grab dinner",
+          "pos": "phr.",
+          "meaning": "一起吃晚餐"
+        },
+        {
+          "word": "together",
+          "pos": "adv.",
+          "meaning": "一起"
+        },
+        {
+          "word": "after",
+          "pos": "prep.",
+          "meaning": "在…之後"
+        },
+        {
+          "word": "work",
+          "pos": "n.",
+          "meaning": "工作"
+        },
+        {
+          "word": "sounds great",
+          "pos": "phr.",
+          "meaning": "聽起來很棒"
+        },
+        {
+          "word": "should",
+          "pos": "v.",
+          "meaning": "應該"
+        },
+        {
+          "word": "go",
+          "pos": "v.",
+          "meaning": "去"
+        }
+      ],
+      "grammarNote": "Do you want to + 動詞原形？詢問對方意願。Where should we go? 是「我們該去哪裡？」，should 後面用動詞原形。"
     },
     {
       "id": 17,
@@ -258,7 +956,40 @@
       "answer": 1,
       "translation": "A：「祝你回程飛行平安！」 B：「謝謝！我落地後傳訊息給你。」",
       "explanation": "回應別人的行前祝福，道謝並說到達後報平安最自然。",
-      "speakText": "Have a safe flight home!"
+      "speakText": "Have a safe flight home!",
+      "vocabNotes": [
+        {
+          "word": "have a safe flight",
+          "pos": "phr.",
+          "meaning": "祝旅途平安"
+        },
+        {
+          "word": "home",
+          "pos": "adv.",
+          "meaning": "回家"
+        },
+        {
+          "word": "thanks",
+          "pos": "n.",
+          "meaning": "謝謝"
+        },
+        {
+          "word": "text",
+          "pos": "v.",
+          "meaning": "傳簡訊"
+        },
+        {
+          "word": "when",
+          "pos": "conj.",
+          "meaning": "當…時"
+        },
+        {
+          "word": "land",
+          "pos": "v.",
+          "meaning": "降落"
+        }
+      ],
+      "grammarNote": "when I land 是時間副詞子句，雖然指未來，但要用現在式 land，不用 will land。"
     },
     {
       "id": 18,
@@ -273,7 +1004,60 @@
       "answer": 2,
       "translation": "氣象預報說會下雨，請記得帶一把雨傘。",
       "explanation": "umbrella 是「雨傘」；envelope 信封、armchair 扶手椅、elevator 電梯。",
-      "speakText": "Please remember to bring an, blank, because the forecast says it will rain."
+      "speakText": "Please remember to bring an, blank, because the forecast says it will rain.",
+      "vocabNotes": [
+        {
+          "word": "remember",
+          "pos": "v.",
+          "meaning": "記得"
+        },
+        {
+          "word": "bring",
+          "pos": "v.",
+          "meaning": "帶來"
+        },
+        {
+          "word": "because",
+          "pos": "conj.",
+          "meaning": "因為"
+        },
+        {
+          "word": "forecast",
+          "pos": "n.",
+          "meaning": "天氣預報"
+        },
+        {
+          "word": "says",
+          "pos": "v.",
+          "meaning": "說（第三人稱單數）"
+        },
+        {
+          "word": "rain",
+          "pos": "v.",
+          "meaning": "下雨"
+        },
+        {
+          "word": "umbrella",
+          "pos": "n.",
+          "meaning": "雨傘"
+        },
+        {
+          "word": "elevator",
+          "pos": "n.",
+          "meaning": "電梯"
+        },
+        {
+          "word": "envelope",
+          "pos": "n.",
+          "meaning": "信封"
+        },
+        {
+          "word": "armchair",
+          "pos": "n.",
+          "meaning": "扶手椅"
+        }
+      ],
+      "grammarNote": "remember to + 動詞原形 表示「記得要做…」。because 引導原因子句，說明為什麼要帶雨傘。"
     },
     {
       "id": 19,
@@ -288,7 +1072,70 @@
       "answer": 0,
       "translation": "我需要看一下我的行事曆，確認下週四下午有沒有空。",
       "explanation": "calendar 指「日曆／行事曆」；blanket 毯子、suitcase 行李箱、mirror 鏡子。",
-      "speakText": "I need to check my, blank, to see if I am free next Thursday afternoon."
+      "speakText": "I need to check my, blank, to see if I am free next Thursday afternoon.",
+      "vocabNotes": [
+        {
+          "word": "need",
+          "pos": "v.",
+          "meaning": "需要"
+        },
+        {
+          "word": "check",
+          "pos": "v.",
+          "meaning": "查看"
+        },
+        {
+          "word": "calendar",
+          "pos": "n.",
+          "meaning": "行事曆"
+        },
+        {
+          "word": "see",
+          "pos": "v.",
+          "meaning": "看"
+        },
+        {
+          "word": "if",
+          "pos": "conj.",
+          "meaning": "是否"
+        },
+        {
+          "word": "free",
+          "pos": "adj.",
+          "meaning": "有空的"
+        },
+        {
+          "word": "next",
+          "pos": "adj.",
+          "meaning": "下一個"
+        },
+        {
+          "word": "Thursday",
+          "pos": "n.",
+          "meaning": "星期四"
+        },
+        {
+          "word": "afternoon",
+          "pos": "n.",
+          "meaning": "下午"
+        },
+        {
+          "word": "blanket",
+          "pos": "n.",
+          "meaning": "毯子"
+        },
+        {
+          "word": "suitcase",
+          "pos": "n.",
+          "meaning": "行李箱"
+        },
+        {
+          "word": "mirror",
+          "pos": "n.",
+          "meaning": "鏡子"
+        }
+      ],
+      "grammarNote": "if 在這裡表示「是否」，引導間接問句。on + 星期幾 表示「在星期幾」，所以用 next Thursday afternoon。"
     },
     {
       "id": 20,
@@ -303,7 +1150,50 @@
       "answer": 3,
       "translation": "這碗湯喝起來有點清淡，可以遞給我鹽巴嗎？",
       "explanation": "salt 是「鹽巴」，搭配 soup tastes plain（湯太淡）最合適。",
-      "speakText": "The soup tastes a little plain. Could you pass me the, blank?"
+      "speakText": "The soup tastes a little plain. Could you pass me the, blank?",
+      "vocabNotes": [
+        {
+          "word": "soup",
+          "pos": "n.",
+          "meaning": "湯"
+        },
+        {
+          "word": "tastes",
+          "pos": "v.",
+          "meaning": "嚐起來（第三人稱單數）"
+        },
+        {
+          "word": "plain",
+          "pos": "adj.",
+          "meaning": "清淡的、沒味道的"
+        },
+        {
+          "word": "pass",
+          "pos": "v.",
+          "meaning": "遞給"
+        },
+        {
+          "word": "salt",
+          "pos": "n.",
+          "meaning": "鹽"
+        },
+        {
+          "word": "sand",
+          "pos": "n.",
+          "meaning": "沙子"
+        },
+        {
+          "word": "silk",
+          "pos": "n.",
+          "meaning": "絲綢"
+        },
+        {
+          "word": "soap",
+          "pos": "n.",
+          "meaning": "肥皂"
+        }
+      ],
+      "grammarNote": "taste 是感官動詞，後面直接接形容詞：tastes plain。pass me the salt 是「把鹽遞給我」，me 是間接受詞。"
     },
     {
       "id": 21,
@@ -318,7 +1208,60 @@
       "answer": 1,
       "translation": "我的手機電量快沒了，所以我正在找充電器。",
       "explanation": "charger 是「充電器」，battery is almost empty 表示快沒電。",
-      "speakText": "My phone battery is almost empty, so I am looking for a, blank."
+      "speakText": "My phone battery is almost empty, so I am looking for a, blank.",
+      "vocabNotes": [
+        {
+          "word": "phone",
+          "pos": "n.",
+          "meaning": "手機"
+        },
+        {
+          "word": "battery",
+          "pos": "n.",
+          "meaning": "電池"
+        },
+        {
+          "word": "almost",
+          "pos": "adv.",
+          "meaning": "幾乎"
+        },
+        {
+          "word": "empty",
+          "pos": "adj.",
+          "meaning": "空的"
+        },
+        {
+          "word": "so",
+          "pos": "conj.",
+          "meaning": "所以"
+        },
+        {
+          "word": "looking for",
+          "pos": "phr.",
+          "meaning": "尋找"
+        },
+        {
+          "word": "charger",
+          "pos": "n.",
+          "meaning": "充電器"
+        },
+        {
+          "word": "waiter",
+          "pos": "n.",
+          "meaning": "服務生"
+        },
+        {
+          "word": "painter",
+          "pos": "n.",
+          "meaning": "畫家"
+        },
+        {
+          "word": "singer",
+          "pos": "n.",
+          "meaning": "歌手"
+        }
+      ],
+      "grammarNote": "so 連接結果，「所以…」。look for 是「尋找」，現在進行式 am looking for 表示正在找。"
     },
     {
       "id": 22,
@@ -333,7 +1276,55 @@
       "answer": 2,
       "translation": "我們從附近的麵包店買了新鮮麵包和可頌。",
       "explanation": "bakery 是「麵包店」；library 圖書館、factory 工廠、laundry 洗衣店。",
-      "speakText": "We bought fresh bread and croissants from the neighborhood, blank."
+      "speakText": "We bought fresh bread and croissants from the neighborhood, blank.",
+      "vocabNotes": [
+        {
+          "word": "bought",
+          "pos": "v.",
+          "meaning": "買（過去式）"
+        },
+        {
+          "word": "fresh",
+          "pos": "adj.",
+          "meaning": "新鮮的"
+        },
+        {
+          "word": "bread",
+          "pos": "n.",
+          "meaning": "麵包"
+        },
+        {
+          "word": "croissants",
+          "pos": "n.",
+          "meaning": "可頌麵包"
+        },
+        {
+          "word": "neighborhood",
+          "pos": "n.",
+          "meaning": "附近的社區"
+        },
+        {
+          "word": "bakery",
+          "pos": "n.",
+          "meaning": "麵包店"
+        },
+        {
+          "word": "library",
+          "pos": "n.",
+          "meaning": "圖書館"
+        },
+        {
+          "word": "factory",
+          "pos": "n.",
+          "meaning": "工廠"
+        },
+        {
+          "word": "laundry",
+          "pos": "n.",
+          "meaning": "洗衣店"
+        }
+      ],
+      "grammarNote": "bought 是 buy 的過去式。from the neighborhood bakery 表示「從附近的麵包店」，from 表示來源。"
     },
     {
       "id": 23,
@@ -348,7 +1339,70 @@
       "answer": 3,
       "translation": "連續走了十公里沒有休息，她覺得非常累。",
       "explanation": "tired 表示「疲倦的」，符合連續走十公里後的感受。",
-      "speakText": "She felt very, blank, after walking ten kilometers without a break."
+      "speakText": "She felt very, blank, after walking ten kilometers without a break.",
+      "vocabNotes": [
+        {
+          "word": "felt",
+          "pos": "v.",
+          "meaning": "感覺（過去式）"
+        },
+        {
+          "word": "very",
+          "pos": "adv.",
+          "meaning": "非常"
+        },
+        {
+          "word": "after",
+          "pos": "prep.",
+          "meaning": "在…之後"
+        },
+        {
+          "word": "walking",
+          "pos": "v.",
+          "meaning": "走路（動名詞）"
+        },
+        {
+          "word": "ten",
+          "pos": "num.",
+          "meaning": "十"
+        },
+        {
+          "word": "kilometers",
+          "pos": "n.",
+          "meaning": "公里"
+        },
+        {
+          "word": "without",
+          "pos": "prep.",
+          "meaning": "沒有"
+        },
+        {
+          "word": "break",
+          "pos": "n.",
+          "meaning": "休息"
+        },
+        {
+          "word": "tired",
+          "pos": "adj.",
+          "meaning": "疲倦的"
+        },
+        {
+          "word": "bright",
+          "pos": "adj.",
+          "meaning": "明亮的"
+        },
+        {
+          "word": "cheap",
+          "pos": "adj.",
+          "meaning": "便宜的"
+        },
+        {
+          "word": "quiet",
+          "pos": "adj.",
+          "meaning": "安靜的"
+        }
+      ],
+      "grammarNote": "felt 是 feel 的過去式，後面可接形容詞（felt tired）。介系詞 after、without 後面的動詞要用動名詞（walking）。"
     },
     {
       "id": 24,
@@ -363,7 +1417,65 @@
       "answer": 0,
       "translation": "登機前，每位乘客都必須出示護照。",
       "explanation": "passport 是「護照」；notebook 筆記本、postcard 明信片、bookmark 書籤。",
-      "speakText": "Before boarding the airplane, every passenger must show their, blank."
+      "speakText": "Before boarding the airplane, every passenger must show their, blank.",
+      "vocabNotes": [
+        {
+          "word": "before",
+          "pos": "prep.",
+          "meaning": "在…之前"
+        },
+        {
+          "word": "boarding",
+          "pos": "v.",
+          "meaning": "登機（動名詞）"
+        },
+        {
+          "word": "airplane",
+          "pos": "n.",
+          "meaning": "飛機"
+        },
+        {
+          "word": "every",
+          "pos": "adj.",
+          "meaning": "每一個"
+        },
+        {
+          "word": "passenger",
+          "pos": "n.",
+          "meaning": "乘客"
+        },
+        {
+          "word": "must",
+          "pos": "v.",
+          "meaning": "必須"
+        },
+        {
+          "word": "show",
+          "pos": "v.",
+          "meaning": "出示"
+        },
+        {
+          "word": "passport",
+          "pos": "n.",
+          "meaning": "護照"
+        },
+        {
+          "word": "bookmark",
+          "pos": "n.",
+          "meaning": "書籤"
+        },
+        {
+          "word": "notebook",
+          "pos": "n.",
+          "meaning": "筆記本"
+        },
+        {
+          "word": "postcard",
+          "pos": "n.",
+          "meaning": "明信片"
+        }
+      ],
+      "grammarNote": "before + 動名詞（boarding）表示「在…之前」。must 是情態助動詞，後面的動詞用原形 show。"
     },
     {
       "id": 25,
@@ -378,7 +1490,55 @@
       "answer": 1,
       "translation": "這間飯店房間從陽台看出去有很棒的海景。",
       "explanation": "a view of the ocean 是常見搭配，指「海景／海洋視野」。",
-      "speakText": "This hotel room has a lovely, blank, of the ocean from the balcony."
+      "speakText": "This hotel room has a lovely, blank, of the ocean from the balcony.",
+      "vocabNotes": [
+        {
+          "word": "hotel",
+          "pos": "n.",
+          "meaning": "飯店"
+        },
+        {
+          "word": "room",
+          "pos": "n.",
+          "meaning": "房間"
+        },
+        {
+          "word": "lovely",
+          "pos": "adj.",
+          "meaning": "很美的"
+        },
+        {
+          "word": "view",
+          "pos": "n.",
+          "meaning": "景色"
+        },
+        {
+          "word": "ocean",
+          "pos": "n.",
+          "meaning": "海洋"
+        },
+        {
+          "word": "balcony",
+          "pos": "n.",
+          "meaning": "陽台"
+        },
+        {
+          "word": "rule",
+          "pos": "n.",
+          "meaning": "規則"
+        },
+        {
+          "word": "bill",
+          "pos": "n.",
+          "meaning": "帳單"
+        },
+        {
+          "word": "size",
+          "pos": "n.",
+          "meaning": "尺寸"
+        }
+      ],
+      "grammarNote": "a view of + 地方 表示「…的景色」，例如 a view of the ocean。from the balcony 表示「從陽台看出去」。"
     },
     {
       "id": 26,
@@ -393,7 +1553,60 @@
       "answer": 3,
       "translation": "請保留收據，以防之後想要退換這雙鞋。",
       "explanation": "receipt 是「收據」；注意常混淆的 recipe 是「食譜」。",
-      "speakText": "Please keep your, blank, in case you want to return the shoes later."
+      "speakText": "Please keep your, blank, in case you want to return the shoes later.",
+      "vocabNotes": [
+        {
+          "word": "keep",
+          "pos": "v.",
+          "meaning": "保留"
+        },
+        {
+          "word": "in case",
+          "pos": "phr.",
+          "meaning": "以防"
+        },
+        {
+          "word": "want",
+          "pos": "v.",
+          "meaning": "想要"
+        },
+        {
+          "word": "return",
+          "pos": "v.",
+          "meaning": "退回"
+        },
+        {
+          "word": "shoes",
+          "pos": "n.",
+          "meaning": "鞋子"
+        },
+        {
+          "word": "later",
+          "pos": "adv.",
+          "meaning": "之後"
+        },
+        {
+          "word": "receipt",
+          "pos": "n.",
+          "meaning": "收據"
+        },
+        {
+          "word": "report",
+          "pos": "n.",
+          "meaning": "報告"
+        },
+        {
+          "word": "result",
+          "pos": "n.",
+          "meaning": "結果"
+        },
+        {
+          "word": "recipe",
+          "pos": "n.",
+          "meaning": "食譜"
+        }
+      ],
+      "grammarNote": "in case 表示「以防、萬一」，後面接受詞或子句。want to + 動詞原形 表示「想要做…」。"
     },
     {
       "id": 27,
@@ -408,7 +1621,55 @@
       "answer": 2,
       "translation": "這間咖啡廳早上非常安靜祥和，很適合讀書。",
       "explanation": "peaceful 表示「平靜安寧的」；crowded 則是「擁擠的」。",
-      "speakText": "The cafe is very, blank, in the morning, so it is a great place to study."
+      "speakText": "The cafe is very, blank, in the morning, so it is a great place to study.",
+      "vocabNotes": [
+        {
+          "word": "café",
+          "pos": "n.",
+          "meaning": "咖啡廳"
+        },
+        {
+          "word": "morning",
+          "pos": "n.",
+          "meaning": "早晨"
+        },
+        {
+          "word": "great",
+          "pos": "adj.",
+          "meaning": "很棒的"
+        },
+        {
+          "word": "place",
+          "pos": "n.",
+          "meaning": "地方"
+        },
+        {
+          "word": "study",
+          "pos": "v.",
+          "meaning": "讀書"
+        },
+        {
+          "word": "peaceful",
+          "pos": "adj.",
+          "meaning": "寧靜的"
+        },
+        {
+          "word": "heavy",
+          "pos": "adj.",
+          "meaning": "重的"
+        },
+        {
+          "word": "crowded",
+          "pos": "adj.",
+          "meaning": "擁擠的"
+        },
+        {
+          "word": "broken",
+          "pos": "adj.",
+          "meaning": "壞掉的"
+        }
+      ],
+      "grammarNote": "so 表示結果：「所以…」。a great place to study 中，to study 是不定詞，修飾 place，表示「讀書的好地方」。"
     },
     {
       "id": 28,
@@ -423,7 +1684,55 @@
       "answer": 0,
       "translation": "今晚回家路上可以提醒我買牛奶嗎？",
       "explanation": "remind someone to do something 是「提醒某人做某事」。",
-      "speakText": "Could you, blank, me to buy milk on the way home tonight?"
+      "speakText": "Could you, blank, me to buy milk on the way home tonight?",
+      "vocabNotes": [
+        {
+          "word": "could you",
+          "pos": "phr.",
+          "meaning": "你可以…嗎"
+        },
+        {
+          "word": "remind",
+          "pos": "v.",
+          "meaning": "提醒"
+        },
+        {
+          "word": "buy",
+          "pos": "v.",
+          "meaning": "買"
+        },
+        {
+          "word": "milk",
+          "pos": "n.",
+          "meaning": "牛奶"
+        },
+        {
+          "word": "on the way home",
+          "pos": "phr.",
+          "meaning": "回家路上"
+        },
+        {
+          "word": "tonight",
+          "pos": "n.",
+          "meaning": "今晚"
+        },
+        {
+          "word": "borrow",
+          "pos": "v.",
+          "meaning": "借入"
+        },
+        {
+          "word": "cancel",
+          "pos": "v.",
+          "meaning": "取消"
+        },
+        {
+          "word": "repair",
+          "pos": "v.",
+          "meaning": "修理"
+        }
+      ],
+      "grammarNote": "remind + 人 + to + 動詞原形 表示「提醒某人做…」，例如 remind me to buy milk。"
     },
     {
       "id": 29,
@@ -438,7 +1747,55 @@
       "answer": 3,
       "translation": "說明非常清楚，所以每個人立刻就看懂了。",
       "explanation": "clear 表示「清楚明白的」，與 understood right away 呼應。",
-      "speakText": "The instructions were so, blank, that everyone understood them right away."
+      "speakText": "The instructions were so, blank, that everyone understood them right away.",
+      "vocabNotes": [
+        {
+          "word": "instructions",
+          "pos": "n.",
+          "meaning": "說明、指示"
+        },
+        {
+          "word": "so ... that",
+          "pos": "phr.",
+          "meaning": "如此…以致於"
+        },
+        {
+          "word": "everyone",
+          "pos": "pron.",
+          "meaning": "每個人"
+        },
+        {
+          "word": "understood",
+          "pos": "v.",
+          "meaning": "理解（過去式）"
+        },
+        {
+          "word": "right away",
+          "pos": "phr.",
+          "meaning": "立刻"
+        },
+        {
+          "word": "clear",
+          "pos": "adj.",
+          "meaning": "清楚的"
+        },
+        {
+          "word": "bitter",
+          "pos": "adj.",
+          "meaning": "苦的"
+        },
+        {
+          "word": "empty",
+          "pos": "adj.",
+          "meaning": "空的"
+        },
+        {
+          "word": "narrow",
+          "pos": "adj.",
+          "meaning": "狹窄的"
+        }
+      ],
+      "grammarNote": "so + 形容詞 + that ... 表示「如此…以致於…」。understood 是 understand 的過去式。"
     },
     {
       "id": 30,
@@ -453,7 +1810,55 @@
       "answer": 1,
       "translation": "我不小心把家裡鑰匙忘在廚房流理台上了。",
       "explanation": "house keys 指「家門鑰匙」。",
-      "speakText": "I accidentally left my house, blank, on the kitchen counter."
+      "speakText": "I accidentally left my house, blank, on the kitchen counter.",
+      "vocabNotes": [
+        {
+          "word": "accidentally",
+          "pos": "adv.",
+          "meaning": "不小心地"
+        },
+        {
+          "word": "left",
+          "pos": "v.",
+          "meaning": "留下（過去式）"
+        },
+        {
+          "word": "house",
+          "pos": "n.",
+          "meaning": "房子"
+        },
+        {
+          "word": "kitchen",
+          "pos": "n.",
+          "meaning": "廚房"
+        },
+        {
+          "word": "counter",
+          "pos": "n.",
+          "meaning": "檯面"
+        },
+        {
+          "word": "keys",
+          "pos": "n.",
+          "meaning": "鑰匙"
+        },
+        {
+          "word": "bees",
+          "pos": "n.",
+          "meaning": "蜜蜂"
+        },
+        {
+          "word": "knees",
+          "pos": "n.",
+          "meaning": "膝蓋"
+        },
+        {
+          "word": "trees",
+          "pos": "n.",
+          "meaning": "樹"
+        }
+      ],
+      "grammarNote": "left 是 leave 的過去式。on the kitchen counter 表示「在廚房檯面上」，平面上用介系詞 on。"
     },
     {
       "id": 31,
@@ -468,7 +1873,50 @@
       "answer": 0,
       "translation": "他在那間義大利餐廳訂了七點的位子。",
       "explanation": "make a reservation 是「訂位／預約」。",
-      "speakText": "He made a, blank, at the Italian restaurant for seven o'clock."
+      "speakText": "He made a, blank, at the Italian restaurant for seven o'clock.",
+      "vocabNotes": [
+        {
+          "word": "made",
+          "pos": "v.",
+          "meaning": "做（過去式）"
+        },
+        {
+          "word": "Italian",
+          "pos": "adj.",
+          "meaning": "義大利的"
+        },
+        {
+          "word": "restaurant",
+          "pos": "n.",
+          "meaning": "餐廳"
+        },
+        {
+          "word": "seven o'clock",
+          "pos": "phr.",
+          "meaning": "七點鐘"
+        },
+        {
+          "word": "reservation",
+          "pos": "n.",
+          "meaning": "預約、訂位"
+        },
+        {
+          "word": "conversation",
+          "pos": "n.",
+          "meaning": "對話"
+        },
+        {
+          "word": "celebration",
+          "pos": "n.",
+          "meaning": "慶祝"
+        },
+        {
+          "word": "decoration",
+          "pos": "n.",
+          "meaning": "裝飾"
+        }
+      ],
+      "grammarNote": "make a reservation 是固定搭配，表示「訂位」。made 是 make 的過去式。for seven o'clock 表示預約的時間是七點。"
     },
     {
       "id": 32,
@@ -483,7 +1931,50 @@
       "answer": 2,
       "translation": "這雙慢跑鞋真的很舒服，我可以穿一整天。",
       "explanation": "comfortable 是「舒適的」，符合穿一整天的語境。",
-      "speakText": "These running shoes are really, blank; I can wear them all day."
+      "speakText": "These running shoes are really, blank; I can wear them all day.",
+      "vocabNotes": [
+        {
+          "word": "running shoes",
+          "pos": "n.",
+          "meaning": "跑步鞋"
+        },
+        {
+          "word": "really",
+          "pos": "adv.",
+          "meaning": "真的"
+        },
+        {
+          "word": "wear",
+          "pos": "v.",
+          "meaning": "穿"
+        },
+        {
+          "word": "all day",
+          "pos": "phr.",
+          "meaning": "一整天"
+        },
+        {
+          "word": "comfortable",
+          "pos": "adj.",
+          "meaning": "舒適的"
+        },
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "meaning": "昂貴的"
+        },
+        {
+          "word": "difficult",
+          "pos": "adj.",
+          "meaning": "困難的"
+        },
+        {
+          "word": "dangerous",
+          "pos": "adj.",
+          "meaning": "危險的"
+        }
+      ],
+      "grammarNote": "分號（;）連接兩個相關的句子。can 是情態助動詞，後面用動詞原形 wear。"
     },
     {
       "id": 33,
@@ -498,7 +1989,60 @@
       "answer": 3,
       "translation": "我們今晚就得收拾行李，因為明天班機很早。",
       "explanation": "pack one's bags 是固定搭配，指「打包行李」。",
-      "speakText": "We need to, blank, our bags tonight because our flight is early tomorrow."
+      "speakText": "We need to, blank, our bags tonight because our flight is early tomorrow.",
+      "vocabNotes": [
+        {
+          "word": "need to",
+          "pos": "phr.",
+          "meaning": "需要"
+        },
+        {
+          "word": "bags",
+          "pos": "n.",
+          "meaning": "包包、行李"
+        },
+        {
+          "word": "tonight",
+          "pos": "n.",
+          "meaning": "今晚"
+        },
+        {
+          "word": "flight",
+          "pos": "n.",
+          "meaning": "班機"
+        },
+        {
+          "word": "early",
+          "pos": "adj.",
+          "meaning": "早的"
+        },
+        {
+          "word": "tomorrow",
+          "pos": "n.",
+          "meaning": "明天"
+        },
+        {
+          "word": "pack",
+          "pos": "v.",
+          "meaning": "打包"
+        },
+        {
+          "word": "fold",
+          "pos": "v.",
+          "meaning": "摺疊"
+        },
+        {
+          "word": "bake",
+          "pos": "v.",
+          "meaning": "烘焙"
+        },
+        {
+          "word": "pour",
+          "pos": "v.",
+          "meaning": "倒（液體）"
+        }
+      ],
+      "grammarNote": "need to + 動詞原形 表示「需要做…」。because 引導原因子句，說明為什麼今晚要打包行李。"
     },
     {
       "id": 34,
@@ -513,7 +2057,60 @@
       "answer": 1,
       "translation": "一本好字典能幫你快速查詢不熟的英文單字。",
       "explanation": "dictionary 是「字典」，搭配 look up words（查單字）。",
-      "speakText": "A good, blank, helps you look up unfamiliar English words quickly."
+      "speakText": "A good, blank, helps you look up unfamiliar English words quickly.",
+      "vocabNotes": [
+        {
+          "word": "good",
+          "pos": "adj.",
+          "meaning": "好的"
+        },
+        {
+          "word": "helps",
+          "pos": "v.",
+          "meaning": "幫助（第三人稱單數）"
+        },
+        {
+          "word": "look up",
+          "pos": "phr.",
+          "meaning": "查詢"
+        },
+        {
+          "word": "unfamiliar",
+          "pos": "adj.",
+          "meaning": "不熟悉的"
+        },
+        {
+          "word": "words",
+          "pos": "n.",
+          "meaning": "單字"
+        },
+        {
+          "word": "quickly",
+          "pos": "adv.",
+          "meaning": "快速地"
+        },
+        {
+          "word": "dictionary",
+          "pos": "n.",
+          "meaning": "字典"
+        },
+        {
+          "word": "directory",
+          "pos": "n.",
+          "meaning": "名錄"
+        },
+        {
+          "word": "document",
+          "pos": "n.",
+          "meaning": "文件"
+        },
+        {
+          "word": "delivery",
+          "pos": "n.",
+          "meaning": "遞送"
+        }
+      ],
+      "grammarNote": "help + 人 + 動詞原形 表示「幫助某人做…」。look up 是「（在字典等中）查詢」。"
     },
     {
       "id": 35,
@@ -528,7 +2125,45 @@
       "answer": 2,
       "translation": "我姊姊每天晚上煮晚餐時都會聽音樂。",
       "explanation": "every evening 表達習慣用現在簡單式，主詞 My sister 為第三人稱單數，動詞加 s 成為 listens。",
-      "speakText": "My sister, blank, to music while she cooks dinner every evening."
+      "speakText": "My sister, blank, to music while she cooks dinner every evening.",
+      "vocabNotes": [
+        {
+          "word": "sister",
+          "pos": "n.",
+          "meaning": "姊妹"
+        },
+        {
+          "word": "music",
+          "pos": "n.",
+          "meaning": "音樂"
+        },
+        {
+          "word": "while",
+          "pos": "conj.",
+          "meaning": "當…的時候"
+        },
+        {
+          "word": "cooks",
+          "pos": "v.",
+          "meaning": "煮（第三人稱單數）"
+        },
+        {
+          "word": "dinner",
+          "pos": "n.",
+          "meaning": "晚餐"
+        },
+        {
+          "word": "every evening",
+          "pos": "phr.",
+          "meaning": "每天傍晚"
+        },
+        {
+          "word": "listens",
+          "pos": "v.",
+          "meaning": "聽（第三人稱單數）"
+        }
+      ],
+      "grammarNote": "every evening 表示習慣，用現在簡單式。主詞 My sister 是第三人稱單數，動詞要加 -s：listens。"
     },
     {
       "id": 36,
@@ -543,7 +2178,35 @@
       "answer": 0,
       "translation": "我們上週六在夜市玩得非常開心。",
       "explanation": "last Saturday 是過去時間，have 的過去式為 had。",
-      "speakText": "We, blank, a wonderful time at the night market last Saturday."
+      "speakText": "We, blank, a wonderful time at the night market last Saturday.",
+      "vocabNotes": [
+        {
+          "word": "wonderful",
+          "pos": "adj.",
+          "meaning": "美好的"
+        },
+        {
+          "word": "time",
+          "pos": "n.",
+          "meaning": "時光"
+        },
+        {
+          "word": "night market",
+          "pos": "n.",
+          "meaning": "夜市"
+        },
+        {
+          "word": "last Saturday",
+          "pos": "phr.",
+          "meaning": "上週六"
+        },
+        {
+          "word": "had",
+          "pos": "v.",
+          "meaning": "有（have 的過去式）"
+        }
+      ],
+      "grammarNote": "last Saturday 表示過去的時間，所以動詞用過去式 had。have a wonderful time 是「玩得很開心」。"
     },
     {
       "id": 37,
@@ -558,7 +2221,40 @@
       "answer": 3,
       "translation": "你看！孩子們現在正在公園裡放風箏。",
       "explanation": "Look! 與 right now 提示正在進行的動作，用現在進行式 are flying。",
-      "speakText": "Look! The children, blank, kites in the park right now."
+      "speakText": "Look! The children, blank, kites in the park right now.",
+      "vocabNotes": [
+        {
+          "word": "look",
+          "pos": "v.",
+          "meaning": "看"
+        },
+        {
+          "word": "children",
+          "pos": "n.",
+          "meaning": "孩子們"
+        },
+        {
+          "word": "kites",
+          "pos": "n.",
+          "meaning": "風箏"
+        },
+        {
+          "word": "park",
+          "pos": "n.",
+          "meaning": "公園"
+        },
+        {
+          "word": "right now",
+          "pos": "phr.",
+          "meaning": "現在"
+        },
+        {
+          "word": "are flying",
+          "pos": "v.",
+          "meaning": "正在飛（現在進行式）"
+        }
+      ],
+      "grammarNote": "Look! 和 right now 表示動作正在發生，用現在進行式 be + V-ing：are flying。主詞 The children 是複數，所以用 are。"
     },
     {
       "id": 38,
@@ -573,7 +2269,40 @@
       "answer": 1,
       "translation": "桌上有兩杯茶。",
       "explanation": "There be 句型的動詞單複數看後面的名詞，two cups 為複數，故用 are。",
-      "speakText": "There, blank, two cups of tea on the table."
+      "speakText": "There, blank, two cups of tea on the table.",
+      "vocabNotes": [
+        {
+          "word": "there are",
+          "pos": "phr.",
+          "meaning": "有（存在）"
+        },
+        {
+          "word": "two",
+          "pos": "num.",
+          "meaning": "二"
+        },
+        {
+          "word": "cups",
+          "pos": "n.",
+          "meaning": "杯子"
+        },
+        {
+          "word": "tea",
+          "pos": "n.",
+          "meaning": "茶"
+        },
+        {
+          "word": "table",
+          "pos": "n.",
+          "meaning": "桌子"
+        },
+        {
+          "word": "are",
+          "pos": "v.",
+          "meaning": "是（複數）"
+        }
+      ],
+      "grammarNote": "There is / There are 表示「有…」。後面的名詞 two cups 是複數，所以用 There are。"
     },
     {
       "id": 39,
@@ -588,7 +2317,35 @@
       "answer": 2,
       "translation": "你的朋友住在大學附近嗎？",
       "explanation": "一般動詞 live 形成疑問句需用助動詞；主詞 your friend 為第三人稱單數，故用 Does。",
-      "speakText": "Blank, your friend live near the university?"
+      "speakText": "Blank, your friend live near the university?",
+      "vocabNotes": [
+        {
+          "word": "friend",
+          "pos": "n.",
+          "meaning": "朋友"
+        },
+        {
+          "word": "live",
+          "pos": "v.",
+          "meaning": "居住"
+        },
+        {
+          "word": "near",
+          "pos": "prep.",
+          "meaning": "在…附近"
+        },
+        {
+          "word": "university",
+          "pos": "n.",
+          "meaning": "大學"
+        },
+        {
+          "word": "does",
+          "pos": "v.",
+          "meaning": "助動詞（第三人稱單數）"
+        }
+      ],
+      "grammarNote": "現在簡單式的疑問句，主詞是第三人稱單數（your friend）時用 Does + 主詞 + 動詞原形：Does your friend live ...?"
     },
     {
       "id": 40,
@@ -603,7 +2360,30 @@
       "answer": 0,
       "translation": "我平日通常在七點半起床。",
       "explanation": "明確的幾點幾分（時間點）前面使用介系詞 at。",
-      "speakText": "I usually wake up, blank, seven thirty on weekdays."
+      "speakText": "I usually wake up, blank, seven thirty on weekdays.",
+      "vocabNotes": [
+        {
+          "word": "wake up",
+          "pos": "phr.",
+          "meaning": "起床"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在（某時刻）"
+        },
+        {
+          "word": "weekdays",
+          "pos": "n.",
+          "meaning": "平日"
+        },
+        {
+          "word": "usually",
+          "pos": "adv.",
+          "meaning": "通常"
+        }
+      ],
+      "grammarNote": "表示「在幾點幾分」這種時間點，用介系詞 at：at 7:30。in 用於月份、年份，on 用於日期、星期。"
     },
     {
       "id": 41,
@@ -618,7 +2398,30 @@
       "answer": 3,
       "translation": "她的生日在十月。",
       "explanation": "單獨的月份（不加幾號）前面使用介系詞 in。",
-      "speakText": "Her birthday is, blank, October."
+      "speakText": "Her birthday is, blank, October.",
+      "vocabNotes": [
+        {
+          "word": "birthday",
+          "pos": "n.",
+          "meaning": "生日"
+        },
+        {
+          "word": "October",
+          "pos": "n.",
+          "meaning": "十月"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在（月份）"
+        },
+        {
+          "word": "her",
+          "pos": "pron.",
+          "meaning": "她的"
+        }
+      ],
+      "grammarNote": "月份前面用介系詞 in：in October。日期用 on（on October 5），時間點用 at。"
     },
     {
       "id": 42,
@@ -633,7 +2436,45 @@
       "answer": 2,
       "translation": "這個行李箱比我去年用的那個輕多了。",
       "explanation": "句中有 than 表示比較級，單音節形容詞 light 的比較級是 lighter。",
-      "speakText": "This suitcase is much, blank, than the one I used last year."
+      "speakText": "This suitcase is much, blank, than the one I used last year.",
+      "vocabNotes": [
+        {
+          "word": "suitcase",
+          "pos": "n.",
+          "meaning": "行李箱"
+        },
+        {
+          "word": "much",
+          "pos": "adv.",
+          "meaning": "…得多"
+        },
+        {
+          "word": "lighter",
+          "pos": "adj.",
+          "meaning": "比較輕的"
+        },
+        {
+          "word": "than",
+          "pos": "conj.",
+          "meaning": "比"
+        },
+        {
+          "word": "one",
+          "pos": "pron.",
+          "meaning": "那個（代替前面提過的名詞）"
+        },
+        {
+          "word": "used",
+          "pos": "v.",
+          "meaning": "使用（過去式）"
+        },
+        {
+          "word": "last year",
+          "pos": "phr.",
+          "meaning": "去年"
+        }
+      ],
+      "grammarNote": "比較級 + than 表示「比…更…」。單音節形容詞 light 的比較級是字尾加 -er：lighter，前面可用 much 加強語氣。"
     },
     {
       "id": 43,
@@ -648,7 +2489,35 @@
       "answer": 1,
       "translation": "因為網路斷線，她沒有收到那封電子郵件。",
       "explanation": "助動詞 didn't 後面必須接原形動詞 receive。",
-      "speakText": "She didn't, blank, the email because her internet was down."
+      "speakText": "She didn't, blank, the email because her internet was down.",
+      "vocabNotes": [
+        {
+          "word": "didn't",
+          "pos": "v.",
+          "meaning": "沒有（過去式否定助動詞）"
+        },
+        {
+          "word": "receive",
+          "pos": "v.",
+          "meaning": "收到"
+        },
+        {
+          "word": "email",
+          "pos": "n.",
+          "meaning": "電子郵件"
+        },
+        {
+          "word": "internet",
+          "pos": "n.",
+          "meaning": "網路"
+        },
+        {
+          "word": "down",
+          "pos": "adj.",
+          "meaning": "故障的、斷線的"
+        }
+      ],
+      "grammarNote": "過去式否定句用 didn't + 動詞原形：didn't receive，不能用 didn't received。"
     },
     {
       "id": 44,
@@ -663,7 +2532,35 @@
       "answer": 0,
       "translation": "你的紅茶裡要加多少糖？",
       "explanation": "sugar（糖）是不可數名詞，詢問數量使用 How much。",
-      "speakText": "How, blank, sugar do you want in your black tea?"
+      "speakText": "How, blank, sugar do you want in your black tea?",
+      "vocabNotes": [
+        {
+          "word": "how much",
+          "pos": "phr.",
+          "meaning": "多少（不可數）"
+        },
+        {
+          "word": "sugar",
+          "pos": "n.",
+          "meaning": "糖"
+        },
+        {
+          "word": "want",
+          "pos": "v.",
+          "meaning": "想要"
+        },
+        {
+          "word": "black tea",
+          "pos": "n.",
+          "meaning": "紅茶"
+        },
+        {
+          "word": "much",
+          "pos": "adj.",
+          "meaning": "許多（不可數）"
+        }
+      ],
+      "grammarNote": "sugar 是不可數名詞，詢問數量用 How much；可數名詞複數才用 How many。"
     },
     {
       "id": 45,
@@ -678,7 +2575,35 @@
       "answer": 3,
       "translation": "我喜歡搭公車的時候聽英文 Podcast。",
       "explanation": "動詞 enjoy 後面要接動名詞（V-ing），故選 listening to。",
-      "speakText": "I enjoy, blank, English podcasts while riding the bus."
+      "speakText": "I enjoy, blank, English podcasts while riding the bus.",
+      "vocabNotes": [
+        {
+          "word": "enjoy",
+          "pos": "v.",
+          "meaning": "享受、喜歡"
+        },
+        {
+          "word": "listening to",
+          "pos": "phr.",
+          "meaning": "聆聽"
+        },
+        {
+          "word": "podcasts",
+          "pos": "n.",
+          "meaning": "Podcast 節目"
+        },
+        {
+          "word": "riding",
+          "pos": "v.",
+          "meaning": "搭乘（動名詞）"
+        },
+        {
+          "word": "bus",
+          "pos": "n.",
+          "meaning": "公車"
+        }
+      ],
+      "grammarNote": "enjoy 後面的動詞要用動名詞：enjoy listening to ...。listen 後面要加 to 才能接受詞。while + V-ing 表示「在…的時候」。"
     },
     {
       "id": 46,
@@ -693,7 +2618,55 @@
       "answer": 2,
       "translation": "如果明天天氣好，我們就會去爬山。",
       "explanation": "if 引導條件子句，表達「如果……就……」。",
-      "speakText": "We will go hiking tomorrow, blank, the weather is nice."
+      "speakText": "We will go hiking tomorrow, blank, the weather is nice.",
+      "vocabNotes": [
+        {
+          "word": "will",
+          "pos": "v.",
+          "meaning": "將會"
+        },
+        {
+          "word": "hiking",
+          "pos": "n.",
+          "meaning": "健行"
+        },
+        {
+          "word": "tomorrow",
+          "pos": "n.",
+          "meaning": "明天"
+        },
+        {
+          "word": "if",
+          "pos": "conj.",
+          "meaning": "如果"
+        },
+        {
+          "word": "weather",
+          "pos": "n.",
+          "meaning": "天氣"
+        },
+        {
+          "word": "nice",
+          "pos": "adj.",
+          "meaning": "好的"
+        },
+        {
+          "word": "but",
+          "pos": "conj.",
+          "meaning": "但是"
+        },
+        {
+          "word": "so",
+          "pos": "conj.",
+          "meaning": "所以"
+        },
+        {
+          "word": "or",
+          "pos": "conj.",
+          "meaning": "或者"
+        }
+      ],
+      "grammarNote": "if 引導條件子句。條件子句雖然指未來，仍用現在式（the weather is nice），主要子句用 will + 動詞原形。"
     },
     {
       "id": 47,
@@ -708,7 +2681,45 @@
       "answer": 0,
       "translation": "他因為每天練習，英文說得非常好。",
       "explanation": "修飾一般動詞 speaks 需要用副詞 well，而不是形容詞 good。",
-      "speakText": "He speaks English very, blank, because he practices every day."
+      "speakText": "He speaks English very, blank, because he practices every day.",
+      "vocabNotes": [
+        {
+          "word": "speaks",
+          "pos": "v.",
+          "meaning": "說（第三人稱單數）"
+        },
+        {
+          "word": "English",
+          "pos": "n.",
+          "meaning": "英文"
+        },
+        {
+          "word": "very",
+          "pos": "adv.",
+          "meaning": "非常"
+        },
+        {
+          "word": "well",
+          "pos": "adv.",
+          "meaning": "好好地"
+        },
+        {
+          "word": "practices",
+          "pos": "v.",
+          "meaning": "練習"
+        },
+        {
+          "word": "every day",
+          "pos": "phr.",
+          "meaning": "每天"
+        },
+        {
+          "word": "good",
+          "pos": "adj.",
+          "meaning": "好的"
+        }
+      ],
+      "grammarNote": "修飾動詞 speaks 要用副詞 well，不能用形容詞 good。good 用來修飾名詞。"
     },
     {
       "id": 48,
@@ -723,7 +2734,35 @@
       "answer": 1,
       "translation": "冰箱裡還有剩蘋果嗎？",
       "explanation": "疑問句中搭配複數可數名詞 apples，使用 any 表示「任何／一些」。",
-      "speakText": "Are there, blank, apples left in the refrigerator?"
+      "speakText": "Are there, blank, apples left in the refrigerator?",
+      "vocabNotes": [
+        {
+          "word": "are there",
+          "pos": "phr.",
+          "meaning": "有…嗎"
+        },
+        {
+          "word": "apples",
+          "pos": "n.",
+          "meaning": "蘋果"
+        },
+        {
+          "word": "left",
+          "pos": "adj.",
+          "meaning": "剩下的"
+        },
+        {
+          "word": "refrigerator",
+          "pos": "n.",
+          "meaning": "冰箱"
+        },
+        {
+          "word": "any",
+          "pos": "adj.",
+          "meaning": "一些（疑問句、否定句用）"
+        }
+      ],
+      "grammarNote": "疑問句和否定句中，表示「一些」常用 any。apples 是可數名詞複數，所以用 Are there ...?"
     },
     {
       "id": 49,
@@ -738,7 +2777,40 @@
       "answer": 3,
       "translation": "我爸媽下個月要去日本度個小假。",
       "explanation": "next month 是未來計畫，常用 be going (to) 表達已安排好的未來行程，主詞為複數用 are going。",
-      "speakText": "My parents, blank, to Japan next month for a short vacation."
+      "speakText": "My parents, blank, to Japan next month for a short vacation.",
+      "vocabNotes": [
+        {
+          "word": "parents",
+          "pos": "n.",
+          "meaning": "父母"
+        },
+        {
+          "word": "Japan",
+          "pos": "n.",
+          "meaning": "日本"
+        },
+        {
+          "word": "next month",
+          "pos": "phr.",
+          "meaning": "下個月"
+        },
+        {
+          "word": "short",
+          "pos": "adj.",
+          "meaning": "短暫的"
+        },
+        {
+          "word": "vacation",
+          "pos": "n.",
+          "meaning": "假期"
+        },
+        {
+          "word": "are going",
+          "pos": "v.",
+          "meaning": "將要去（現在進行式表未來）"
+        }
+      ],
+      "grammarNote": "be going to + 動詞原形 表示計畫好的未來。主詞 My parents 是複數，所以用 are going。next month 表示未來時間。"
     },
     {
       "id": 50,
@@ -753,7 +2825,35 @@
       "answer": 2,
       "translation": "那就是我買到最喜歡的旅遊指南的那間書店。",
       "explanation": "先行詞 the bookstore 是地點，且關係子句中缺少「在那裡」的副詞概念，故用關係副詞 where。",
-      "speakText": "That is the bookstore, blank, I bought my favorite travel guide."
+      "speakText": "That is the bookstore, blank, I bought my favorite travel guide.",
+      "vocabNotes": [
+        {
+          "word": "bookstore",
+          "pos": "n.",
+          "meaning": "書店"
+        },
+        {
+          "word": "bought",
+          "pos": "v.",
+          "meaning": "買（過去式）"
+        },
+        {
+          "word": "favorite",
+          "pos": "adj.",
+          "meaning": "最喜歡的"
+        },
+        {
+          "word": "travel guide",
+          "pos": "n.",
+          "meaning": "旅遊指南"
+        },
+        {
+          "word": "where",
+          "pos": "adv.",
+          "meaning": "在那裡（關係副詞）"
+        }
+      ],
+      "grammarNote": "關係副詞 where 引導形容詞子句，修飾表示地點的名詞 bookstore，說明「在那裡買了旅遊指南的那家書店」。"
     }
   ]
 }

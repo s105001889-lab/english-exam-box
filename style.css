@@ -1092,3 +1092,170 @@ button, select, textarea, input {
   box-shadow: var(--shadow-lg);
   white-space: nowrap;
 }
+
+/* Score report block on graded result card */
+.report-block {
+  margin-top: 18px;
+  text-align: left;
+}
+
+.report-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 10px;
+}
+
+.report-row .btn {
+  min-height: 48px;
+  padding: 10px 10px;
+  font-size: 14.5px;
+  text-decoration: none;
+  white-space: normal;
+  line-height: 1.3;
+}
+
+.btn-accent-outline {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.report-caption {
+  margin: 8px 2px 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+@media (max-width: 340px) {
+  .report-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Collapsible 單字與文法解析 (graded review only) */
+.notes-wrap {
+  margin-top: 10px;
+}
+
+.notes-toggle {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-size: 14.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.notes-toggle.open {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.notes-caret {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.notes-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s ease;
+}
+
+.notes-collapse.open {
+  grid-template-rows: 1fr;
+}
+
+.notes-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.notes-body {
+  padding: 12px 14px 14px;
+  border: 1px solid var(--accent-border);
+  border-top: none;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  background: var(--surface);
+}
+
+.notes-heading {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.vocab-list + .notes-heading {
+  margin-top: 14px;
+}
+
+.vocab-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.vocab-item {
+  display: grid;
+  grid-template-columns: minmax(0, auto) auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 14.5px;
+}
+
+.vocab-item:last-child {
+  border-bottom: none;
+}
+
+.vocab-word {
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.vocab-pos {
+  font-size: 11.5px;
+  font-style: italic;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.vocab-meaning {
+  color: var(--text);
+  text-align: right;
+}
+
+.grammar-note {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notes-collapse {
+    transition: none;
+  }
+}
