@@ -1133,14 +1133,24 @@ button, select, textarea, input {
   }
 }
 
-/* Collapsible 單字與文法解析 (graded review only) */
+/* Collapsible 單字意思 / 文法解析 (graded review only, two independent buttons) */
 .notes-wrap {
   margin-top: 10px;
 }
 
+.notes-btn-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.notes-btn-row.single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .notes-toggle {
   width: 100%;
-  min-height: 48px;
+  min-height: 46px;
   padding: 10px 14px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
@@ -1153,20 +1163,22 @@ button, select, textarea, input {
   justify-content: space-between;
   gap: 8px;
   cursor: pointer;
-  transition: background 0.15s, border-color 0.15s;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 
 .notes-toggle.open {
   border-color: var(--accent-border);
   background: var(--accent-soft);
   color: var(--accent);
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
 }
 
 .notes-caret {
   font-size: 15px;
   color: var(--text-muted);
+}
+
+.notes-toggle.open .notes-caret {
+  color: var(--accent);
 }
 
 .notes-collapse {
@@ -1184,24 +1196,19 @@ button, select, textarea, input {
   min-height: 0;
 }
 
+.notes-panel-gap {
+  padding-top: 8px;
+}
+
 .notes-body {
-  padding: 12px 14px 14px;
+  padding: 8px 14px 10px;
   border: 1px solid var(--accent-border);
-  border-top: none;
-  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  border-radius: var(--radius-sm);
   background: var(--surface);
 }
 
-.notes-heading {
-  margin: 0 0 8px;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--text-muted);
-  letter-spacing: 0.03em;
-}
-
-.vocab-list + .notes-heading {
-  margin-top: 14px;
+.notes-body:has(.grammar-note) {
+  padding: 10px 12px;
 }
 
 .vocab-list {
@@ -1258,4 +1265,71 @@ button, select, textarea, input {
   .notes-collapse {
     transition: none;
   }
+}
+
+/* Background auto-send status + settings */
+.autosend-status {
+  margin: 16px 0 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+}
+
+.autosend-status.sent {
+  background: var(--correct-soft);
+  color: var(--correct);
+}
+
+.autosend-status.failed {
+  background: var(--wrong-soft);
+  color: var(--wrong);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.resend-row {
+  margin-bottom: 8px;
+}
+
+.btn-subtle {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.report-row.subtle .btn {
+  min-height: 44px;
+  font-size: 13.5px;
+}
+
+.settings-status {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-faint);
+}
+
+.settings-status.on {
+  color: var(--correct);
+}
+
+.settings-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: -4px;
+}
+
+.settings-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  font-size: 14px;
 }

@@ -19,7 +19,8 @@
   let gradingView = null; // { examId, answers, score, correct, total, stars, starDelta, filter }
   let speechErrorMsg = "";
   let justRevealedDraw = false;
-  let openNotes = new Set(); // question IDs whose 單字與文法解析 panel is expanded (graded review only)
+  let openVocab = new Set(); // question IDs whose 單字意思 list is expanded (graded review only)
+  let openGrammar = new Set(); // question IDs whose 文法解析 box is expanded (graded review only)
   let toastTimer = null;
 
   function defaultPersisted() {
@@ -288,6 +289,7 @@
     };
     window.scrollTo({ top: 0, behavior: "smooth" });
     render();
+    autoSendReport(exam, gradingView);
   }
 
   function promptSubmit(exam) {
@@ -411,8 +413,10 @@
     const vocab = Array.isArray(q.vocabNotes) ? q.vocabNotes.filter((v) => v && v.word && v.meaning) : [];
     const grammar = typeof q.grammarNote === "string" ? q.grammarNote.trim() : "";
     if (vocab.length === 0 && !grammar) return "";
-    const open = openNotes.has(q.id);
-    const panelId = `notes-panel-${q.id}`;
+    const vocabOpen = openVocab.has(q.id);
+    const grammarOpen = openGrammar.has(q.id);
+    const vocabId = `vocab-panel-${q.id}`;
+    const grammarId = `grammar-panel-${q.id}`;
     const vocabHtml = vocab
       .map(
         (v) => `
@@ -425,30 +429,220 @@
       )
       .join("");
     return `
-      <div class="notes-wrap">
-        <button type="button" class="notes-toggle${open ? " open" : ""}" data-action="toggle-notes" data-qid="${q.id}" aria-expanded="${open}" aria-controls="${panelId}">
-          <span>單字與文法解析</span>
-          <span class="notes-caret" aria-hidden="true">${open ? "▴" : "▾"}</span>
-        </button>
-        <div class="notes-collapse${open ? " open" : ""}" id="${panelId}">
-          <div class="notes-inner"${open ? "" : ' aria-hidden="true"'}>
-            <div class="notes-body">
-              ${
-                vocab.length
-                  ? `<h4 class="notes-heading">單字意思</h4>
-                     <ul class="vocab-list">${vocabHtml}</ul>`
-                  : ""
-              }
-              ${
-                grammar
-                  ? `<h4 class="notes-heading">這句的文法</h4>
-                     <p class="grammar-note">${escapeHtml(grammar)}</p>`
-                  : ""
-              }
+      <div class="notes-wrap" data-qid="${q.id}">
+        <div class="notes-btn-row${vocab.length && grammar ? "" : " single"}">
+          ${
+            vocab.length
+              ? `<button type="button" class="notes-toggle${vocabOpen ? " open" : ""}" data-action="toggle-notes" data-kind="vocab" data-qid="${q.id}" aria-expanded="${vocabOpen}" aria-controls="${vocabId}">
+                  <span>單字意思</span>
+                  <span class="notes-caret" aria-hidden="true">${vocabOpen ? "▴" : "▾"}</span>
+                </button>`
+              : ""
+          }
+          ${
+            grammar
+              ? `<button type="button" class="notes-toggle${grammarOpen ? " open" : ""}" data-action="toggle-notes" data-kind="grammar" data-qid="${q.id}" aria-expanded="${grammarOpen}" aria-controls="${grammarId}">
+                  <span>文法解析</span>
+                  <span class="notes-caret" aria-hidden="true">${grammarOpen ? "▴" : "▾"}</span>
+                </button>`
+              : ""
+          }
+        </div>
+        ${
+          vocab.length
+            ? `<div class="notes-collapse${vocabOpen ? " open" : ""}" id="${vocabId}">
+                <div class="notes-inner"${vocabOpen ? "" : ' aria-hidden="true"'}>
+                  <div class="notes-panel-gap"><div class="notes-body">
+                    <ul class="vocab-list">${vocabHtml}</ul>
+                  </div></div>
+                </div>
+              </div>`
+            : ""
+        }
+        ${
+          grammar
+            ? `<div class="notes-collapse${grammarOpen ? " open" : ""}" id="${grammarId}">
+                <div class="notes-inner"${grammarOpen ? "" : ' aria-hidden="true"'}>
+                  <div class="notes-panel-gap"><div class="notes-body">
+                    <p class="grammar-note">${escapeHtml(grammar)}</p>
+                  </div></div>
+                </div>
+              </div>`
+            : ""
+        }
+      </div>
+    `;
+  }
+
+  const REPORT_CFG_KEY = "eng_exam_report_endpoint_v1";
+  const REPORT_URL_PREFIX = "https://script.google.com/macros/s/";
+  let reportSendState = null; // { examId, status: "sending" | "sent" | "failed", at }
+
+  function loadReportConfig() {
+    try {
+      const raw = window.localStorage.getItem(REPORT_CFG_KEY);
+      if (!raw) return null;
+      const cfg = JSON.parse(raw);
+      if (!cfg || typeof cfg.url !== "string" || !cfg.url.startsWith(REPORT_URL_PREFIX)) return null;
+      return { url: cfg.url, key: typeof cfg.key === "string" ? cfg.key : "" };
+    } catch {
+      return null;
+    }
+  }
+
+  function saveReportConfig(url, key) {
+    window.localStorage.setItem(REPORT_CFG_KEY, JSON.stringify({ url, key: key || "" }));
+  }
+
+  function applyReportHashSetup() {
+    try {
+      const hash = window.location.hash || "";
+      if (!hash.includes("report_url=")) return false;
+      const params = new URLSearchParams(hash.slice(1));
+      const url = (params.get("report_url") || "").trim();
+      const key = (params.get("report_key") || "").trim();
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      if (!url.startsWith(REPORT_URL_PREFIX)) {
+        showToast("設定連結無效，未啟用自動寄回");
+        return false;
+      }
+      saveReportConfig(url, key);
+      window.setTimeout(() => showToast("已啟用交卷後自動寄回成績"), 300);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function buildReportPayload(exam, gv, cfg) {
+    const categories = {};
+    for (const cat of CATEGORIES) {
+      const qs = exam.questions.filter((q) => q.category === cat);
+      const ok = qs.filter((q) => gv.answers[q.id] === q.answer).length;
+      categories[cat] = `${ok} / ${qs.length}`;
+    }
+    const wrongNums = exam.questions.filter((q) => gv.answers[q.id] !== q.answer).map((q) => q.id);
+    return {
+      key: cfg.key || "",
+      examId: exam.id,
+      examTitle: exam.title,
+      score: gv.score,
+      correct: gv.correct,
+      total: gv.total,
+      stars: gv.stars,
+      categories,
+      wrongNums,
+      subject: `英文考卷成績回報｜${exam.id}（${gv.score}分）`,
+      body: buildReportSummary(exam, gv)
+    };
+  }
+
+  async function sendReportInBackground(exam, gv) {
+    const cfg = loadReportConfig();
+    if (!cfg) return;
+    reportSendState = { examId: exam.id, status: "sending", at: "" };
+    render();
+    try {
+      const res = await fetch(cfg.url, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(buildReportPayload(exam, gv, cfg)),
+        redirect: "follow",
+        // Apps Script responses usually omit CORS headers; the request is still delivered.
+        // "no-cors" yields an opaque response, which we treat as delivered.
+        mode: "no-cors"
+      });
+      const ok = res.ok || res.type === "opaque" || (res.status >= 200 && res.status < 400);
+      if (!ok) throw new Error("HTTP " + res.status);
+      const at = formatHHMM();
+      const rec = state.examRecords[exam.id];
+      if (rec) {
+        rec.lastSentAt = at;
+        rec.lastSentFor = rec.completedAt || "";
+        saveState(false);
+      }
+      reportSendState = { examId: exam.id, status: "sent", at };
+    } catch {
+      reportSendState = { examId: exam.id, status: "failed", at: "" };
+    }
+    if (gradingView && gradingView.examId === exam.id && activeTab === "exam") render();
+  }
+
+  function autoSendReport(exam, gv) {
+    if (!loadReportConfig()) return;
+    sendReportInBackground(exam, gv);
+  }
+
+  function savedSentAt(examId) {
+    const rec = state.examRecords[examId];
+    if (!rec || !rec.lastSentAt) return "";
+    // Only treat as sent if it belongs to the latest graded attempt.
+    if (rec.lastSentFor && rec.completedAt && rec.lastSentFor !== rec.completedAt) return "";
+    return rec.lastSentAt;
+  }
+
+  function renderReportBlock(exam, gv) {
+    const cfg = loadReportConfig();
+    let status = "";
+    let at = "";
+    if (reportSendState && reportSendState.examId === exam.id) {
+      status = reportSendState.status;
+      at = reportSendState.at;
+    }
+    if (status !== "sending" && status !== "failed") {
+      const saved = savedSentAt(exam.id);
+      if (saved) {
+        status = "sent";
+        at = saved;
+      }
+    }
+    const subtle = status === "sent" || status === "sending";
+    let statusHtml = "";
+    if (cfg || status) {
+      if (status === "sending") statusHtml = `<p class="autosend-status sending">正在背景自動寄回成績…</p>`;
+      else if (status === "sent") statusHtml = `<p class="autosend-status sent">✓ 已自動寄回成績（${escapeHtml(at)}）</p>`;
+      else if (status === "failed") statusHtml = `<p class="autosend-status failed">自動寄送未成功，請點下方「一鍵寄信」或「複製成績摘要」</p>`;
+    }
+    const resendHtml =
+      cfg && status !== "sending"
+        ? `<button type="button" class="btn btn-subtle btn-full" data-action="resend-report">重新寄出</button>`
+        : "";
+    const caption = cfg
+      ? "交卷後會自動在背景寄回你的成績，隔天 8 點就會依弱項調整新考卷；若自動寄送未成功，可點「一鍵寄信回報成績」或「複製成績摘要」。"
+      : "按寄出後會自動收到你的成績，隔天 8 點就會依弱項調整新考卷；若沒設定郵件 App，也可以點「複製成績摘要」貼回聊天室。";
+    return `
+          <div class="report-block">
+            ${statusHtml}
+            ${resendHtml ? `<div class="resend-row">${resendHtml}</div>` : ""}
+            <div class="report-row${subtle ? " subtle" : ""}">
+              <a class="btn ${subtle ? "btn-subtle" : "btn-accent-outline"}" href="${escapeHtml(buildReportMailto(exam, gv))}">✉ 一鍵寄信回報成績</a>
+              <button type="button" class="btn${subtle ? " btn-subtle" : ""}" data-action="copy-report">複製成績摘要</button>
+            </div>
+            <p class="report-caption">${caption}</p>
+          </div>
+    `;
+  }
+
+  function renderReportSettings() {
+    const cfg = loadReportConfig();
+    return `
+        <details class="backup-details report-settings">
+          <summary>
+            <span>背景自動寄信設定</span>
+            <span class="settings-status ${cfg ? "on" : ""}">${cfg ? "已啟用" : "未設定"} ▾</span>
+          </summary>
+          <div class="backup-body">
+            <p class="backup-note">設定後，每次按下「交卷批改」都會在背景自動寄回成績，不需要開啟郵件 App。設定只儲存在這支手機中。</p>
+            <label class="settings-label" for="report-url-input">自動寄信網址</label>
+            <input id="report-url-input" class="settings-input" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${REPORT_URL_PREFIX}…/exec" value="${cfg ? escapeHtml(cfg.url) : ""}">
+            <label class="settings-label" for="report-key-input">密鑰（選填）</label>
+            <input id="report-key-input" class="settings-input" type="password" autocomplete="off" placeholder="選填" value="${cfg ? escapeHtml(cfg.key) : ""}">
+            <div class="btn-row" style="margin-top:0;">
+              <button type="button" class="btn btn-primary" data-action="save-report-settings">儲存設定</button>
+              <button type="button" class="btn" data-action="clear-report-settings">清除設定</button>
             </div>
           </div>
-        </div>
-      </div>
+        </details>
     `;
   }
 
@@ -532,13 +726,7 @@
 
           <div class="cat-bars">${barsHtml}</div>
 
-          <div class="report-block">
-            <div class="report-row">
-              <a class="btn btn-accent-outline" href="${escapeHtml(buildReportMailto(exam, gv))}">✉ 一鍵寄信回報成績</a>
-              <button type="button" class="btn" data-action="copy-report">複製成績摘要</button>
-            </div>
-            <p class="report-caption">按寄出後會自動收到你的成績，隔天 8 點就會依弱項調整新考卷；若沒設定郵件 App，也可以點「複製成績摘要」貼回聊天室。</p>
-          </div>
+          ${renderReportBlock(exam, gv)}
 
           <div class="btn-row" style="margin-top:14px;flex-direction:column;">
             ${
@@ -747,6 +935,10 @@
               <button type="button" class="btn btn-danger btn-full" data-action="prompt-reset">重置本機進度</button>
             </div>
           </details>
+        </section>
+
+        <section class="card">
+          ${renderReportSettings()}
         </section>
       </div>
     `;
@@ -965,14 +1157,16 @@
       }
       case "toggle-notes": {
         // Only available inside the graded review; never rendered before grading.
+        // Each button (vocab / grammar) toggles independently.
         if (!gradingView) return;
         const qid = Number(target.dataset.qid);
-        const open = !openNotes.has(qid);
-        if (open) openNotes.add(qid);
-        else openNotes.delete(qid);
+        const kind = target.dataset.kind === "grammar" ? "grammar" : "vocab";
+        const set = kind === "grammar" ? openGrammar : openVocab;
+        const open = !set.has(qid);
+        if (open) set.add(qid);
+        else set.delete(qid);
         const btn = target.closest(".notes-toggle");
-        const wrap = btn ? btn.parentElement : null;
-        const panel = wrap ? wrap.querySelector(".notes-collapse") : null;
+        const panel = document.getElementById(`${kind}-panel-${qid}`);
         if (btn && panel) {
           btn.classList.toggle("open", open);
           btn.setAttribute("aria-expanded", String(open));
@@ -1080,12 +1274,46 @@
         }
         break;
       }
+      case "resend-report": {
+        if (!exam || !gradingView) return;
+        sendReportInBackground(exam, gradingView);
+        break;
+      }
+      case "save-report-settings": {
+        const urlEl = document.getElementById("report-url-input");
+        const keyEl = document.getElementById("report-key-input");
+        const url = urlEl ? urlEl.value.trim() : "";
+        const key = keyEl ? keyEl.value.trim() : "";
+        if (!url.startsWith(REPORT_URL_PREFIX)) {
+          showToast("請貼上有效的自動寄信網址");
+          return;
+        }
+        try {
+          saveReportConfig(url, key);
+        } catch {
+          showToast("無法儲存設定");
+          return;
+        }
+        render();
+        showToast("已啟用交卷後自動寄回成績");
+        break;
+      }
+      case "clear-report-settings": {
+        try {
+          window.localStorage.removeItem(REPORT_CFG_KEY);
+        } catch {}
+        reportSendState = null;
+        render();
+        showToast("已清除自動寄信設定");
+        break;
+      }
       case "retake-exam": {
         if (!exam) return;
         state.draftAnswers[exam.id] = {};
         state.draftIndex[exam.id] = 0;
         revealedTranslations.clear();
-        openNotes.clear();
+        openVocab.clear();
+        openGrammar.clear();
         gradingView = null;
         saveState(true);
         window.scrollTo({ top: 0 });
@@ -1124,7 +1352,8 @@
           currentExamId = id;
           gradingView = null;
           revealedTranslations.clear();
-        openNotes.clear();
+        openVocab.clear();
+        openGrammar.clear();
           activeTab = "exam";
           render();
           await ensureExamLoaded(id);
@@ -1221,7 +1450,8 @@
         gradingView = null;
         justRevealedDraw = false;
         revealedTranslations.clear();
-        openNotes.clear();
+        openVocab.clear();
+        openGrammar.clear();
         applyTheme();
         saveState(true);
         render();
@@ -1236,7 +1466,8 @@
       currentExamId = e.target.value;
       gradingView = null;
       revealedTranslations.clear();
-        openNotes.clear();
+        openVocab.clear();
+        openGrammar.clear();
       render();
       await ensureExamLoaded(currentExamId);
       render();
@@ -1247,6 +1478,7 @@
   async function init() {
     applyTheme();
     updateSavePill(false);
+    applyReportHashSetup();
     try {
       await loadExamIndex();
       if (currentExamId) {
