@@ -1,0 +1,759 @@
+{
+  "id": "exam-2026-12-24",
+  "title": "第 1 回｜2026-12-24 基礎綜合考卷",
+  "date": "2026-12-24",
+  "level": "基礎（A1–A2）",
+  "focus": "日常會話、基礎單字、常見文法均衡練習",
+  "questions": [
+    {
+      "id": 1,
+      "category": "日常會話",
+      "prompt": "A: \"Excuse me, how much is this iced latte?\"  B: \"______\"",
+      "options": [
+        "I am fine, thank you.",
+        "It is four dollars.",
+        "Yes, I like coffee.",
+        "At seven o'clock."
+      ],
+      "answer": 1,
+      "translation": "A：「不好意思，請問這杯冰拿鐵多少錢？」 B：「四美元。」",
+      "explanation": "How much 詢問價格，最適合的回答是金額 It is four dollars.",
+      "speakText": "Excuse me, how much is this iced latte?"
+    },
+    {
+      "id": 2,
+      "category": "日常會話",
+      "prompt": "A: \"Would you like a bag for your books?\"  B: \"______\"",
+      "options": [
+        "I read it yesterday.",
+        "They are on the desk.",
+        "Yes, it is a bookstore.",
+        "No, thanks. I have my own."
+      ],
+      "answer": 3,
+      "translation": "A：「請問您的書需要袋子嗎？」 B：「不用了，謝謝，我自己有帶。」",
+      "explanation": "Would you like...? 是禮貌詢問需要與否，婉拒時用 No, thanks. 並補充原因最自然。",
+      "speakText": "Would you like a bag for your books?"
+    },
+    {
+      "id": 3,
+      "category": "日常會話",
+      "prompt": "A: \"What time does the train leave?\"  B: \"______\"",
+      "options": [
+        "In about fifteen minutes.",
+        "It is very fast.",
+        "By bus and subway.",
+        "At the central station."
+      ],
+      "answer": 0,
+      "translation": "A：「火車幾點出發？」 B：「大約十五分鐘後。」",
+      "explanation": "What time 問時間，In about fifteen minutes. 表示「大約十五分鐘後」。",
+      "speakText": "What time does the train leave?"
+    },
+    {
+      "id": 4,
+      "category": "日常會話",
+      "prompt": "A: \"Thank you so much for helping me carry this box.\"  B: \"______\"",
+      "options": [
+        "Nice to meet you too.",
+        "I am sorry to hear that.",
+        "You're welcome! Happy to help.",
+        "See you next Monday."
+      ],
+      "answer": 2,
+      "translation": "A：「非常謝謝你幫我搬這個箱子。」 B：「不客氣！很樂意幫忙。」",
+      "explanation": "回應別人的感謝時，使用 You're welcome! Happy to help. 最自然親切。",
+      "speakText": "Thank you so much for helping me carry this box."
+    },
+    {
+      "id": 5,
+      "category": "日常會話",
+      "prompt": "A: \"How is the weather outside right now?\"  B: \"______\"",
+      "options": [
+        "Yesterday was Tuesday.",
+        "It is sunny and a little windy.",
+        "My coat is blue.",
+        "I went to the park."
+      ],
+      "answer": 1,
+      "translation": "A：「現在外面天氣如何？」 B：「出太陽，而且有一點風。」",
+      "explanation": "詢問天氣用 It is + 天氣形容詞回答。",
+      "speakText": "How is the weather outside right now?"
+    },
+    {
+      "id": 6,
+      "category": "日常會話",
+      "prompt": "A: \"Could you speak a little more slowly, please?\"  B: \"______\"",
+      "options": [
+        "Of course. Let me say that again.",
+        "I have two sisters.",
+        "Yes, I am very tall.",
+        "No, it is not my phone."
+      ],
+      "answer": 0,
+      "translation": "A：「請問你可以說慢一點嗎？」 B：「當然可以，我再說一次。」",
+      "explanation": "回應禮貌請求 Could you...? 時，用 Of course. 答應並主動重說一次最合適。",
+      "speakText": "Could you speak a little more slowly, please?"
+    },
+    {
+      "id": 7,
+      "category": "日常會話",
+      "prompt": "A: \"Where is the nearest subway station?\"  B: \"______\"",
+      "options": [
+        "The ticket is two dollars.",
+        "I take the subway every day.",
+        "It opens at six a.m.",
+        "Go straight and turn left at the corner."
+      ],
+      "answer": 3,
+      "translation": "A：「請問最近的捷運站在哪裡？」 B：「直走，到轉角向左轉。」",
+      "explanation": "Where 詢問地點與方向，Go straight and turn left... 是常見的指路說法。",
+      "speakText": "Where is the nearest subway station?"
+    },
+    {
+      "id": 8,
+      "category": "日常會話",
+      "prompt": "A: \"Are you ready to order, or do you need a few more minutes?\"  B: \"______\"",
+      "options": [
+        "Yes, I ate lunch at noon.",
+        "We came here by taxi.",
+        "Could we have five more minutes, please?",
+        "The menu is on the table."
+      ],
+      "answer": 2,
+      "translation": "A：「請問準備好點餐了，還是需要再等幾分鐘？」 B：「可以再給我們五分鐘嗎？」",
+      "explanation": "餐廳點餐情境中，請服務生稍候常用 Could we have five more minutes, please?",
+      "speakText": "Are you ready to order, or do you need a few more minutes?"
+    },
+    {
+      "id": 9,
+      "category": "日常會話",
+      "prompt": "A: \"I passed my driving test today!\"  B: \"______\"",
+      "options": [
+        "Congratulations! That's wonderful news.",
+        "I don't think it will rain.",
+        "Excuse me, where is the exit?",
+        "No problem, take your time."
+      ],
+      "answer": 0,
+      "translation": "A：「我今天考過駕照了！」 B：「恭喜你！真是太棒的消息了。」",
+      "explanation": "聽到對方分享好消息，用 Congratulations! 表達祝賀。",
+      "speakText": "I passed my driving test today!"
+    },
+    {
+      "id": 10,
+      "category": "日常會話",
+      "prompt": "A: \"I am sorry I am late. The traffic was terrible.\"  B: \"______\"",
+      "options": [
+        "Yes, please sit down there.",
+        "That's okay. We just got here too.",
+        "It costs thirty dollars.",
+        "Happy birthday to you!"
+      ],
+      "answer": 1,
+      "translation": "A：「不好意思我遲到了，路上交通糟透了。」 B：「沒關係，我們也是剛到。」",
+      "explanation": "接受道歉時常說 That's okay. 或 No worries. 來安撫對方。",
+      "speakText": "I am sorry I am late. The traffic was terrible."
+    },
+    {
+      "id": 11,
+      "category": "日常會話",
+      "prompt": "A: \"Can I pay by credit card here?\"  B: \"______\"",
+      "options": [
+        "The bank is closed today.",
+        "Here is your coffee cup.",
+        "Yes, we accept cards and mobile pay.",
+        "I bought a new wallet."
+      ],
+      "answer": 2,
+      "translation": "A：「請問這裡可以刷信用卡嗎？」 B：「可以，我們收信用卡和行動支付。」",
+      "explanation": "詢問付款方式，回答 accept cards（接受刷卡）最準確。",
+      "speakText": "Can I pay by credit card here?"
+    },
+    {
+      "id": 12,
+      "category": "日常會話",
+      "prompt": "A: \"What do you usually do on weekends?\"  B: \"______\"",
+      "options": [
+        "Yes, I have a weekend.",
+        "It is Saturday morning now.",
+        "I am twenty-five years old.",
+        "I usually watch movies or visit friends."
+      ],
+      "answer": 3,
+      "translation": "A：「你週末通常都做什麼？」 B：「我通常會看電影或找朋友。」",
+      "explanation": "問習慣與日常活動，用現在簡單式描述週末常做的事。",
+      "speakText": "What do you usually do on weekends?"
+    },
+    {
+      "id": 13,
+      "category": "日常會話",
+      "prompt": "A: \"Would you mind opening the window? It is a bit warm in here.\"  B: \"______\"",
+      "options": [
+        "Yes, the window is made of glass.",
+        "Not at all. I'll open it right now.",
+        "I closed the door yesterday.",
+        "It is next to the kitchen."
+      ],
+      "answer": 1,
+      "translation": "A：「你介意把窗戶打開嗎？這裡面有點熱。」 B：「一點也不介意，我現在就開。」",
+      "explanation": "Would you mind...? 問「你介意嗎」，答應時要說 Not at all.（完全不介意）。",
+      "speakText": "Would you mind opening the window? It is a bit warm in here."
+    },
+    {
+      "id": 14,
+      "category": "日常會話",
+      "prompt": "A: \"May I try this jacket on in a medium?\"  B: \"______\"",
+      "options": [
+        "Sure, the fitting room is right over there.",
+        "It is hanging in my closet.",
+        "Thank you for calling.",
+        "No, I don't like winter."
+      ],
+      "answer": 0,
+      "translation": "A：「請問我可以試穿這件外套的 M 號嗎？」 B：「當然，試衣間就在那邊。」",
+      "explanation": "try ... on 是「試穿」，fitting room 是「試衣間」，為服飾店常見對話。",
+      "speakText": "May I try this jacket on in a medium?"
+    },
+    {
+      "id": 15,
+      "category": "日常會話",
+      "prompt": "A: \"How long does it take to walk to the museum?\"  B: \"______\"",
+      "options": [
+        "It was built in 1998.",
+        "About three kilometers tall.",
+        "About ten minutes from here.",
+        "Two tickets, please."
+      ],
+      "answer": 2,
+      "translation": "A：「走到博物館大概要多久？」 B：「從這裡走大概十分鐘。」",
+      "explanation": "How long does it take...? 詢問花費的時間，回答 About ten minutes.",
+      "speakText": "How long does it take to walk to the museum?"
+    },
+    {
+      "id": 16,
+      "category": "日常會話",
+      "prompt": "A: \"Do you want to grab dinner together after work?\"  B: \"______\"",
+      "options": [
+        "I work at a design studio.",
+        "Dinner is in the evening.",
+        "Yes, I finished my coffee.",
+        "Sounds great! Where should we go?"
+      ],
+      "answer": 3,
+      "translation": "A：「下班後要不要一起去吃晚餐？」 B：「聽起來很棒！我們要去哪裡吃？」",
+      "explanation": "接受邀約時，Sounds great! 是非常道地自然的口語說法。",
+      "speakText": "Do you want to grab dinner together after work?"
+    },
+    {
+      "id": 17,
+      "category": "日常會話",
+      "prompt": "A: \"Have a safe flight home!\"  B: \"______\"",
+      "options": [
+        "I packed two sweaters.",
+        "Thanks! I'll text you when I land.",
+        "Yes, it is a window seat.",
+        "The airport is very big."
+      ],
+      "answer": 1,
+      "translation": "A：「祝你回程飛行平安！」 B：「謝謝！我落地後傳訊息給你。」",
+      "explanation": "回應別人的行前祝福，道謝並說到達後報平安最自然。",
+      "speakText": "Have a safe flight home!"
+    },
+    {
+      "id": 18,
+      "category": "單字字彙",
+      "prompt": "Please remember to bring an ______ because the forecast says it will rain.",
+      "options": [
+        "elevator",
+        "envelope",
+        "umbrella",
+        "armchair"
+      ],
+      "answer": 2,
+      "translation": "氣象預報說會下雨，請記得帶一把雨傘。",
+      "explanation": "umbrella 是「雨傘」；envelope 信封、armchair 扶手椅、elevator 電梯。",
+      "speakText": "Please remember to bring an, blank, because the forecast says it will rain."
+    },
+    {
+      "id": 19,
+      "category": "單字字彙",
+      "prompt": "I need to check my ______ to see if I am free next Thursday afternoon.",
+      "options": [
+        "calendar",
+        "blanket",
+        "suitcase",
+        "mirror"
+      ],
+      "answer": 0,
+      "translation": "我需要看一下我的行事曆，確認下週四下午有沒有空。",
+      "explanation": "calendar 指「日曆／行事曆」；blanket 毯子、suitcase 行李箱、mirror 鏡子。",
+      "speakText": "I need to check my, blank, to see if I am free next Thursday afternoon."
+    },
+    {
+      "id": 20,
+      "category": "單字字彙",
+      "prompt": "The soup tastes a little plain. Could you pass me the ______?",
+      "options": [
+        "sand",
+        "silk",
+        "soap",
+        "salt"
+      ],
+      "answer": 3,
+      "translation": "這碗湯喝起來有點清淡，可以遞給我鹽巴嗎？",
+      "explanation": "salt 是「鹽巴」，搭配 soup tastes plain（湯太淡）最合適。",
+      "speakText": "The soup tastes a little plain. Could you pass me the, blank?"
+    },
+    {
+      "id": 21,
+      "category": "單字字彙",
+      "prompt": "My phone battery is almost empty, so I am looking for a ______.",
+      "options": [
+        "waiter",
+        "charger",
+        "painter",
+        "singer"
+      ],
+      "answer": 1,
+      "translation": "我的手機電量快沒了，所以我正在找充電器。",
+      "explanation": "charger 是「充電器」，battery is almost empty 表示快沒電。",
+      "speakText": "My phone battery is almost empty, so I am looking for a, blank."
+    },
+    {
+      "id": 22,
+      "category": "單字字彙",
+      "prompt": "We bought fresh bread and croissants from the neighborhood ______.",
+      "options": [
+        "library",
+        "factory",
+        "bakery",
+        "laundry"
+      ],
+      "answer": 2,
+      "translation": "我們從附近的麵包店買了新鮮麵包和可頌。",
+      "explanation": "bakery 是「麵包店」；library 圖書館、factory 工廠、laundry 洗衣店。",
+      "speakText": "We bought fresh bread and croissants from the neighborhood, blank."
+    },
+    {
+      "id": 23,
+      "category": "單字字彙",
+      "prompt": "She felt very ______ after walking ten kilometers without a break.",
+      "options": [
+        "bright",
+        "cheap",
+        "quiet",
+        "tired"
+      ],
+      "answer": 3,
+      "translation": "連續走了十公里沒有休息，她覺得非常累。",
+      "explanation": "tired 表示「疲倦的」，符合連續走十公里後的感受。",
+      "speakText": "She felt very, blank, after walking ten kilometers without a break."
+    },
+    {
+      "id": 24,
+      "category": "單字字彙",
+      "prompt": "Before boarding the airplane, every passenger must show their ______.",
+      "options": [
+        "passport",
+        "bookmark",
+        "notebook",
+        "postcard"
+      ],
+      "answer": 0,
+      "translation": "登機前，每位乘客都必須出示護照。",
+      "explanation": "passport 是「護照」；notebook 筆記本、postcard 明信片、bookmark 書籤。",
+      "speakText": "Before boarding the airplane, every passenger must show their, blank."
+    },
+    {
+      "id": 25,
+      "category": "單字字彙",
+      "prompt": "This hotel room has a lovely ______ of the ocean from the balcony.",
+      "options": [
+        "rule",
+        "view",
+        "bill",
+        "size"
+      ],
+      "answer": 1,
+      "translation": "這間飯店房間從陽台看出去有很棒的海景。",
+      "explanation": "a view of the ocean 是常見搭配，指「海景／海洋視野」。",
+      "speakText": "This hotel room has a lovely, blank, of the ocean from the balcony."
+    },
+    {
+      "id": 26,
+      "category": "單字字彙",
+      "prompt": "Please keep your ______ in case you want to return the shoes later.",
+      "options": [
+        "report",
+        "result",
+        "recipe",
+        "receipt"
+      ],
+      "answer": 3,
+      "translation": "請保留收據，以防之後想要退換這雙鞋。",
+      "explanation": "receipt 是「收據」；注意常混淆的 recipe 是「食譜」。",
+      "speakText": "Please keep your, blank, in case you want to return the shoes later."
+    },
+    {
+      "id": 27,
+      "category": "單字字彙",
+      "prompt": "The café is very ______ in the morning, so it is a great place to study.",
+      "options": [
+        "heavy",
+        "crowded",
+        "peaceful",
+        "broken"
+      ],
+      "answer": 2,
+      "translation": "這間咖啡廳早上非常安靜祥和，很適合讀書。",
+      "explanation": "peaceful 表示「平靜安寧的」；crowded 則是「擁擠的」。",
+      "speakText": "The cafe is very, blank, in the morning, so it is a great place to study."
+    },
+    {
+      "id": 28,
+      "category": "單字字彙",
+      "prompt": "Could you ______ me to buy milk on the way home tonight?",
+      "options": [
+        "remind",
+        "borrow",
+        "cancel",
+        "repair"
+      ],
+      "answer": 0,
+      "translation": "今晚回家路上可以提醒我買牛奶嗎？",
+      "explanation": "remind someone to do something 是「提醒某人做某事」。",
+      "speakText": "Could you, blank, me to buy milk on the way home tonight?"
+    },
+    {
+      "id": 29,
+      "category": "單字字彙",
+      "prompt": "The instructions were so ______ that everyone understood them right away.",
+      "options": [
+        "bitter",
+        "empty",
+        "narrow",
+        "clear"
+      ],
+      "answer": 3,
+      "translation": "說明非常清楚，所以每個人立刻就看懂了。",
+      "explanation": "clear 表示「清楚明白的」，與 understood right away 呼應。",
+      "speakText": "The instructions were so, blank, that everyone understood them right away."
+    },
+    {
+      "id": 30,
+      "category": "單字字彙",
+      "prompt": "I accidentally left my house ______ on the kitchen counter.",
+      "options": [
+        "bees",
+        "keys",
+        "knees",
+        "trees"
+      ],
+      "answer": 1,
+      "translation": "我不小心把家裡鑰匙忘在廚房流理台上了。",
+      "explanation": "house keys 指「家門鑰匙」。",
+      "speakText": "I accidentally left my house, blank, on the kitchen counter."
+    },
+    {
+      "id": 31,
+      "category": "單字字彙",
+      "prompt": "He made a ______ at the Italian restaurant for seven o'clock.",
+      "options": [
+        "reservation",
+        "conversation",
+        "celebration",
+        "decoration"
+      ],
+      "answer": 0,
+      "translation": "他在那間義大利餐廳訂了七點的位子。",
+      "explanation": "make a reservation 是「訂位／預約」。",
+      "speakText": "He made a, blank, at the Italian restaurant for seven o'clock."
+    },
+    {
+      "id": 32,
+      "category": "單字字彙",
+      "prompt": "These running shoes are really ______; I can wear them all day.",
+      "options": [
+        "expensive",
+        "difficult",
+        "comfortable",
+        "dangerous"
+      ],
+      "answer": 2,
+      "translation": "這雙慢跑鞋真的很舒服，我可以穿一整天。",
+      "explanation": "comfortable 是「舒適的」，符合穿一整天的語境。",
+      "speakText": "These running shoes are really, blank; I can wear them all day."
+    },
+    {
+      "id": 33,
+      "category": "單字字彙",
+      "prompt": "We need to ______ our bags tonight because our flight is early tomorrow.",
+      "options": [
+        "fold",
+        "bake",
+        "pour",
+        "pack"
+      ],
+      "answer": 3,
+      "translation": "我們今晚就得收拾行李，因為明天班機很早。",
+      "explanation": "pack one's bags 是固定搭配，指「打包行李」。",
+      "speakText": "We need to, blank, our bags tonight because our flight is early tomorrow."
+    },
+    {
+      "id": 34,
+      "category": "單字字彙",
+      "prompt": "A good ______ helps you look up unfamiliar English words quickly.",
+      "options": [
+        "directory",
+        "dictionary",
+        "document",
+        "delivery"
+      ],
+      "answer": 1,
+      "translation": "一本好字典能幫你快速查詢不熟的英文單字。",
+      "explanation": "dictionary 是「字典」，搭配 look up words（查單字）。",
+      "speakText": "A good, blank, helps you look up unfamiliar English words quickly."
+    },
+    {
+      "id": 35,
+      "category": "文法句型",
+      "prompt": "My sister ______ to music while she cooks dinner every evening.",
+      "options": [
+        "listening",
+        "is listen",
+        "listens",
+        "listen"
+      ],
+      "answer": 2,
+      "translation": "我姊姊每天晚上煮晚餐時都會聽音樂。",
+      "explanation": "every evening 表達習慣用現在簡單式，主詞 My sister 為第三人稱單數，動詞加 s 成為 listens。",
+      "speakText": "My sister, blank, to music while she cooks dinner every evening."
+    },
+    {
+      "id": 36,
+      "category": "文法句型",
+      "prompt": "We ______ a wonderful time at the night market last Saturday.",
+      "options": [
+        "had",
+        "having",
+        "have",
+        "has"
+      ],
+      "answer": 0,
+      "translation": "我們上週六在夜市玩得非常開心。",
+      "explanation": "last Saturday 是過去時間，have 的過去式為 had。",
+      "speakText": "We, blank, a wonderful time at the night market last Saturday."
+    },
+    {
+      "id": 37,
+      "category": "文法句型",
+      "prompt": "Look! The children ______ kites in the park right now.",
+      "options": [
+        "fly",
+        "flew",
+        "flies",
+        "are flying"
+      ],
+      "answer": 3,
+      "translation": "你看！孩子們現在正在公園裡放風箏。",
+      "explanation": "Look! 與 right now 提示正在進行的動作，用現在進行式 are flying。",
+      "speakText": "Look! The children, blank, kites in the park right now."
+    },
+    {
+      "id": 38,
+      "category": "文法句型",
+      "prompt": "There ______ two cups of tea on the table.",
+      "options": [
+        "be",
+        "are",
+        "was",
+        "is"
+      ],
+      "answer": 1,
+      "translation": "桌上有兩杯茶。",
+      "explanation": "There be 句型的動詞單複數看後面的名詞，two cups 為複數，故用 are。",
+      "speakText": "There, blank, two cups of tea on the table."
+    },
+    {
+      "id": 39,
+      "category": "文法句型",
+      "prompt": "______ your friend live near the university?",
+      "options": [
+        "Are",
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "answer": 2,
+      "translation": "你的朋友住在大學附近嗎？",
+      "explanation": "一般動詞 live 形成疑問句需用助動詞；主詞 your friend 為第三人稱單數，故用 Does。",
+      "speakText": "Blank, your friend live near the university?"
+    },
+    {
+      "id": 40,
+      "category": "文法句型",
+      "prompt": "I usually wake up ______ 7:30 on weekdays.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "answer": 0,
+      "translation": "我平日通常在七點半起床。",
+      "explanation": "明確的幾點幾分（時間點）前面使用介系詞 at。",
+      "speakText": "I usually wake up, blank, seven thirty on weekdays."
+    },
+    {
+      "id": 41,
+      "category": "文法句型",
+      "prompt": "Her birthday is ______ October.",
+      "options": [
+        "on",
+        "by",
+        "at",
+        "in"
+      ],
+      "answer": 3,
+      "translation": "她的生日在十月。",
+      "explanation": "單獨的月份（不加幾號）前面使用介系詞 in。",
+      "speakText": "Her birthday is, blank, October."
+    },
+    {
+      "id": 42,
+      "category": "文法句型",
+      "prompt": "This suitcase is much ______ than the one I used last year.",
+      "options": [
+        "more light",
+        "light",
+        "lighter",
+        "lightest"
+      ],
+      "answer": 2,
+      "translation": "這個行李箱比我去年用的那個輕多了。",
+      "explanation": "句中有 than 表示比較級，單音節形容詞 light 的比較級是 lighter。",
+      "speakText": "This suitcase is much, blank, than the one I used last year."
+    },
+    {
+      "id": 43,
+      "category": "文法句型",
+      "prompt": "She didn't ______ the email because her internet was down.",
+      "options": [
+        "received",
+        "receive",
+        "receives",
+        "receiving"
+      ],
+      "answer": 1,
+      "translation": "因為網路斷線，她沒有收到那封電子郵件。",
+      "explanation": "助動詞 didn't 後面必須接原形動詞 receive。",
+      "speakText": "She didn't, blank, the email because her internet was down."
+    },
+    {
+      "id": 44,
+      "category": "文法句型",
+      "prompt": "How ______ sugar do you want in your black tea?",
+      "options": [
+        "much",
+        "few",
+        "several",
+        "many"
+      ],
+      "answer": 0,
+      "translation": "你的紅茶裡要加多少糖？",
+      "explanation": "sugar（糖）是不可數名詞，詢問數量使用 How much。",
+      "speakText": "How, blank, sugar do you want in your black tea?"
+    },
+    {
+      "id": 45,
+      "category": "文法句型",
+      "prompt": "I enjoy ______ English podcasts while riding the bus.",
+      "options": [
+        "listen",
+        "to listen",
+        "listened to",
+        "listening to"
+      ],
+      "answer": 3,
+      "translation": "我喜歡搭公車的時候聽英文 Podcast。",
+      "explanation": "動詞 enjoy 後面要接動名詞（V-ing），故選 listening to。",
+      "speakText": "I enjoy, blank, English podcasts while riding the bus."
+    },
+    {
+      "id": 46,
+      "category": "文法句型",
+      "prompt": "We will go hiking tomorrow ______ the weather is nice.",
+      "options": [
+        "but",
+        "so",
+        "if",
+        "or"
+      ],
+      "answer": 2,
+      "translation": "如果明天天氣好，我們就會去爬山。",
+      "explanation": "if 引導條件子句，表達「如果……就……」。",
+      "speakText": "We will go hiking tomorrow, blank, the weather is nice."
+    },
+    {
+      "id": 47,
+      "category": "文法句型",
+      "prompt": "He speaks English very ______ because he practices every day.",
+      "options": [
+        "well",
+        "nice",
+        "fine",
+        "good"
+      ],
+      "answer": 0,
+      "translation": "他因為每天練習，英文說得非常好。",
+      "explanation": "修飾一般動詞 speaks 需要用副詞 well，而不是形容詞 good。",
+      "speakText": "He speaks English very, blank, because he practices every day."
+    },
+    {
+      "id": 48,
+      "category": "文法句型",
+      "prompt": "Are there ______ apples left in the refrigerator?",
+      "options": [
+        "much",
+        "any",
+        "a",
+        "an"
+      ],
+      "answer": 1,
+      "translation": "冰箱裡還有剩蘋果嗎？",
+      "explanation": "疑問句中搭配複數可數名詞 apples，使用 any 表示「任何／一些」。",
+      "speakText": "Are there, blank, apples left in the refrigerator?"
+    },
+    {
+      "id": 49,
+      "category": "文法句型",
+      "prompt": "My parents ______ to Japan next month for a short vacation.",
+      "options": [
+        "went",
+        "goes",
+        "was going",
+        "are going"
+      ],
+      "answer": 3,
+      "translation": "我爸媽下個月要去日本度個小假。",
+      "explanation": "next month 是未來計畫，常用 be going (to) 表達已安排好的未來行程，主詞為複數用 are going。",
+      "speakText": "My parents, blank, to Japan next month for a short vacation."
+    },
+    {
+      "id": 50,
+      "category": "文法句型",
+      "prompt": "That is the bookstore ______ I bought my favorite travel guide.",
+      "options": [
+        "who",
+        "what",
+        "where",
+        "which"
+      ],
+      "answer": 2,
+      "translation": "那就是我買到最喜歡的旅遊指南的那間書店。",
+      "explanation": "先行詞 the bookstore 是地點，且關係子句中缺少「在那裡」的副詞概念，故用關係副詞 where。",
+      "speakText": "That is the bookstore, blank, I bought my favorite travel guide."
+    }
+  ]
+}
