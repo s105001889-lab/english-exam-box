@@ -1,0 +1,3484 @@
+{
+  "id": "exam-2026-12-30",
+  "title": "第 7 回｜2026-12-30 專屬練習考卷",
+  "date": "2026-12-30",
+  "level": "基礎鞏固（A1–A2）",
+  "focus": "基礎單字與文法加強，日常會話少量複習",
+  "questions": [
+    {
+      "id": 1,
+      "category": "單字字彙",
+      "prompt": "My tooth hurts, so I need to see a ______.",
+      "options": [
+        "farmer",
+        "singer",
+        "dentist",
+        "driver"
+      ],
+      "answer": 2,
+      "translation": "我的牙齒痛，所以我需要去看牙醫。",
+      "explanation": "牙齒痛要看牙醫 dentist。farmer 農夫、singer 歌手、driver 司機都不會看牙齒。",
+      "speakText": "My tooth hurts, so I need to see a blank.",
+      "vocabNotes": [
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "tooth",
+          "pos": "n.",
+          "meaning": "牙齒"
+        },
+        {
+          "word": "hurts",
+          "pos": "v.",
+          "meaning": "痛（hurt 的第三人稱單數）"
+        },
+        {
+          "word": "so",
+          "pos": "conj.",
+          "meaning": "所以"
+        },
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "need",
+          "pos": "v.",
+          "meaning": "需要"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "see",
+          "pos": "v.",
+          "meaning": "看見"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "dentist",
+          "pos": "n.",
+          "meaning": "牙醫"
+        },
+        {
+          "word": "farmer",
+          "pos": "n.",
+          "meaning": "農夫"
+        },
+        {
+          "word": "singer",
+          "pos": "n.",
+          "meaning": "歌手"
+        },
+        {
+          "word": "driver",
+          "pos": "n.",
+          "meaning": "司機"
+        },
+        {
+          "word": "need to",
+          "pos": "phr.",
+          "meaning": "需要（做）"
+        },
+        {
+          "word": "see a dentist",
+          "pos": "phr.",
+          "meaning": "看牙醫"
+        }
+      ],
+      "grammarNote": "句子用 so（所以）連接原因和結果；need to + 原形動詞 表示「需要做……」。"
+    },
+    {
+      "id": 2,
+      "category": "文法句型",
+      "prompt": "She ______ to school every day.",
+      "options": [
+        "walks",
+        "walk",
+        "walking",
+        "is walk"
+      ],
+      "answer": 0,
+      "translation": "她每天走路去上學。",
+      "explanation": "every day 表示習慣，用現在簡單式；主詞 She 是第三人稱單數，動詞加 -s：walks。",
+      "speakText": "She blank to school every day.",
+      "vocabNotes": [
+        {
+          "word": "she",
+          "pos": "pron.",
+          "meaning": "她"
+        },
+        {
+          "word": "walks",
+          "pos": "v.",
+          "meaning": "走路（walk 的第三人稱單數）"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "school",
+          "pos": "n.",
+          "meaning": "學校"
+        },
+        {
+          "word": "every",
+          "pos": "adj.",
+          "meaning": "每一個"
+        },
+        {
+          "word": "day",
+          "pos": "n.",
+          "meaning": "一天；日子"
+        },
+        {
+          "word": "walk",
+          "pos": "v.",
+          "meaning": "走路"
+        },
+        {
+          "word": "walking",
+          "pos": "v.",
+          "meaning": "走路（walk 的 -ing 形）"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "walk to school",
+          "pos": "phr.",
+          "meaning": "走路上學"
+        },
+        {
+          "word": "every day",
+          "pos": "phr.",
+          "meaning": "每天"
+        }
+      ],
+      "grammarNote": "第三人稱單數主詞 + 動詞-s（現在簡單式）；walk to school 是「走路上學」。"
+    },
+    {
+      "id": 3,
+      "category": "日常會話",
+      "prompt": "A: \"What color do you like?\"  B: \"______\"",
+      "options": [
+        "I like green.",
+        "I'm eleven.",
+        "At school.",
+        "No, I can't."
+      ],
+      "answer": 0,
+      "translation": "A：「你喜歡什麼顏色？」B：「我喜歡綠色。」",
+      "explanation": "What color 問顏色，要回答一種顏色：I like green.",
+      "speakText": "A: \"What color do you like?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "what",
+          "pos": "pron.",
+          "meaning": "什麼"
+        },
+        {
+          "word": "color",
+          "pos": "n.",
+          "meaning": "顏色"
+        },
+        {
+          "word": "do",
+          "pos": "aux.",
+          "meaning": "（助動詞，用於問句、否定句）"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "like",
+          "pos": "v.",
+          "meaning": "喜歡；（what's ... like）像什麼樣子"
+        },
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "green",
+          "pos": "n./adj.",
+          "meaning": "綠色；綠色的"
+        },
+        {
+          "word": "what color",
+          "pos": "phr.",
+          "meaning": "什麼顏色"
+        }
+      ],
+      "grammarNote": "What color do you like? 用 What color + do + 主詞 + 原形動詞 問喜好；回答 I like + 顏色。"
+    },
+    {
+      "id": 4,
+      "category": "單字字彙",
+      "prompt": "It is very cold. Please put on your ______.",
+      "options": [
+        "shorts",
+        "sandals",
+        "swimsuit",
+        "coat"
+      ],
+      "answer": 3,
+      "translation": "天氣很冷。請穿上你的外套。",
+      "explanation": "天冷要穿外套 coat。shorts 短褲、sandals 涼鞋、swimsuit 泳衣都是熱天穿的。",
+      "speakText": "It is very cold. Please put on your blank.",
+      "vocabNotes": [
+        {
+          "word": "it",
+          "pos": "pron.",
+          "meaning": "它"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "very",
+          "pos": "adv.",
+          "meaning": "非常"
+        },
+        {
+          "word": "cold",
+          "pos": "adj.",
+          "meaning": "冷的"
+        },
+        {
+          "word": "please",
+          "pos": "adv.",
+          "meaning": "請"
+        },
+        {
+          "word": "put",
+          "pos": "v.",
+          "meaning": "放；穿戴（put on）"
+        },
+        {
+          "word": "on",
+          "pos": "prep.",
+          "meaning": "在……上；在（星期幾）"
+        },
+        {
+          "word": "your",
+          "pos": "pron.",
+          "meaning": "你的"
+        },
+        {
+          "word": "coat",
+          "pos": "n.",
+          "meaning": "外套；大衣"
+        },
+        {
+          "word": "shorts",
+          "pos": "n.",
+          "meaning": "短褲"
+        },
+        {
+          "word": "sandals",
+          "pos": "n.",
+          "meaning": "涼鞋（複數）"
+        },
+        {
+          "word": "swimsuit",
+          "pos": "n.",
+          "meaning": "泳衣"
+        },
+        {
+          "word": "put on",
+          "pos": "phr.",
+          "meaning": "穿上；戴上"
+        }
+      ],
+      "grammarNote": "It is + 形容詞 描述天氣；Please + 原形動詞 是禮貌的祈使句；put on 是「穿上」。"
+    },
+    {
+      "id": 5,
+      "category": "文法句型",
+      "prompt": "I ______ a movie last night.",
+      "options": [
+        "watch",
+        "watches",
+        "am watching",
+        "watched"
+      ],
+      "answer": 3,
+      "translation": "我昨晚看了一部電影。",
+      "explanation": "last night（昨晚）是過去時間，要用過去式 watched。",
+      "speakText": "I blank a movie last night.",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "watched",
+          "pos": "v.",
+          "meaning": "看（watch 的過去式）"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "movie",
+          "pos": "n.",
+          "meaning": "電影"
+        },
+        {
+          "word": "last",
+          "pos": "adj.",
+          "meaning": "上一個的；最近過去的"
+        },
+        {
+          "word": "night",
+          "pos": "n.",
+          "meaning": "晚上；夜晚"
+        },
+        {
+          "word": "watch",
+          "pos": "v.",
+          "meaning": "看（電視）"
+        },
+        {
+          "word": "watches",
+          "pos": "v.",
+          "meaning": "看（watch 的第三人稱單數）"
+        },
+        {
+          "word": "am",
+          "pos": "v.",
+          "meaning": "是（主詞是 I）"
+        },
+        {
+          "word": "watching",
+          "pos": "v.",
+          "meaning": "看（watch 的 V-ing）"
+        },
+        {
+          "word": "last night",
+          "pos": "phr.",
+          "meaning": "昨晚"
+        }
+      ],
+      "grammarNote": "過去簡單式：動詞加 -ed；常和 last night、yesterday 等過去時間一起用。"
+    },
+    {
+      "id": 6,
+      "category": "日常會話",
+      "prompt": "A: \"How much is this cap?\"  B: \"______\"",
+      "options": [
+        "It's blue.",
+        "It's two hundred dollars.",
+        "I'm fine.",
+        "Twice a week."
+      ],
+      "answer": 1,
+      "translation": "A：「這頂帽子多少錢？」B：「兩百元。」",
+      "explanation": "How much 問價錢，要回答金額：two hundred dollars。",
+      "speakText": "A: \"How much is this cap?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "how",
+          "pos": "adv.",
+          "meaning": "多少；如何"
+        },
+        {
+          "word": "much",
+          "pos": "adj.",
+          "meaning": "多（how much 多少錢）"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "this",
+          "pos": "pron.",
+          "meaning": "這個（接單數名詞）"
+        },
+        {
+          "word": "cap",
+          "pos": "n.",
+          "meaning": "（有帽簷的）帽子；棒球帽"
+        },
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫"
+        },
+        {
+          "word": "two",
+          "pos": "num.",
+          "meaning": "二"
+        },
+        {
+          "word": "hundred",
+          "pos": "n.",
+          "meaning": "百"
+        },
+        {
+          "word": "dollars",
+          "pos": "n.",
+          "meaning": "元（複數）"
+        },
+        {
+          "word": "how much",
+          "pos": "phr.",
+          "meaning": "多少錢"
+        },
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫，它是"
+        }
+      ],
+      "grammarNote": "How much is + 東西？ 問價格；回答 It's + 金額。"
+    },
+    {
+      "id": 7,
+      "category": "單字字彙",
+      "prompt": "We buy bread at the ______.",
+      "options": [
+        "library",
+        "hospital",
+        "bakery",
+        "post office"
+      ],
+      "answer": 2,
+      "translation": "我們在麵包店買麵包。",
+      "explanation": "賣麵包的地方是麵包店 bakery。library 圖書館、hospital 醫院、post office 郵局都不賣麵包。",
+      "speakText": "We buy bread at the blank.",
+      "vocabNotes": [
+        {
+          "word": "we",
+          "pos": "pron.",
+          "meaning": "我們"
+        },
+        {
+          "word": "buy",
+          "pos": "v.",
+          "meaning": "買"
+        },
+        {
+          "word": "bread",
+          "pos": "n.",
+          "meaning": "麵包"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在（某時間點、某地點）"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "bakery",
+          "pos": "n.",
+          "meaning": "麵包店"
+        },
+        {
+          "word": "library",
+          "pos": "n.",
+          "meaning": "圖書館"
+        },
+        {
+          "word": "hospital",
+          "pos": "n.",
+          "meaning": "醫院"
+        },
+        {
+          "word": "post",
+          "pos": "n.",
+          "meaning": "郵件；（post office）郵局"
+        },
+        {
+          "word": "office",
+          "pos": "n.",
+          "meaning": "辦公室；（post office）郵局"
+        },
+        {
+          "word": "post office",
+          "pos": "phr.",
+          "meaning": "郵局"
+        }
+      ],
+      "grammarNote": "buy + 東西 + at + 地點 表示「在某地買某物」；bread 是不可數名詞，不加 a。"
+    },
+    {
+      "id": 8,
+      "category": "文法句型",
+      "prompt": "There ______ three apples on the table.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "translation": "桌上有三顆蘋果。",
+      "explanation": "three apples 是複數，There 後面用 are。",
+      "speakText": "There blank three apples on the table.",
+      "vocabNotes": [
+        {
+          "word": "there",
+          "pos": "adv.",
+          "meaning": "（there is／are）有"
+        },
+        {
+          "word": "are",
+          "pos": "v.",
+          "meaning": "是（主詞是 you、we、they 或複數）"
+        },
+        {
+          "word": "three",
+          "pos": "num.",
+          "meaning": "三"
+        },
+        {
+          "word": "apples",
+          "pos": "n.",
+          "meaning": "蘋果（複數）"
+        },
+        {
+          "word": "on",
+          "pos": "prep.",
+          "meaning": "在……上；在（星期幾）"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "table",
+          "pos": "n.",
+          "meaning": "桌子"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "am",
+          "pos": "v.",
+          "meaning": "是（主詞是 I）"
+        },
+        {
+          "word": "be",
+          "pos": "v.",
+          "meaning": "是（原形）"
+        },
+        {
+          "word": "on the table",
+          "pos": "phr.",
+          "meaning": "在桌上"
+        }
+      ],
+      "grammarNote": "There is + 單數名詞；There are + 複數名詞，表示「某處有……」。"
+    },
+    {
+      "id": 9,
+      "category": "日常會話",
+      "prompt": "A: \"Can I have some water?\"  B: \"______\"",
+      "options": [
+        "No, thank you.",
+        "You're welcome.",
+        "Nice to meet you.",
+        "Sure. Here you are."
+      ],
+      "answer": 3,
+      "translation": "A：「我可以要一些水嗎？」B：「當然，給你。」",
+      "explanation": "對方要水，最自然是答應並遞給他：Sure. Here you are.",
+      "speakText": "A: \"Can I have some water?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "can",
+          "pos": "aux.",
+          "meaning": "能；會；可以"
+        },
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "have",
+          "pos": "v.",
+          "meaning": "有；吃；進行（活動）"
+        },
+        {
+          "word": "some",
+          "pos": "adj.",
+          "meaning": "一些"
+        },
+        {
+          "word": "water",
+          "pos": "n.",
+          "meaning": "水"
+        },
+        {
+          "word": "sure",
+          "pos": "adv.",
+          "meaning": "當然；沒問題"
+        },
+        {
+          "word": "here",
+          "pos": "adv.",
+          "meaning": "這裡"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "are",
+          "pos": "v.",
+          "meaning": "是（主詞是 you、we、they 或複數）"
+        },
+        {
+          "word": "can i",
+          "pos": "phr.",
+          "meaning": "我可以……嗎？"
+        },
+        {
+          "word": "here you are",
+          "pos": "phr.",
+          "meaning": "給你；拿去吧"
+        }
+      ],
+      "grammarNote": "Can I have + 東西？ 是請求「我可以要……嗎？」；Here you are. 是遞東西時說「給你」。"
+    },
+    {
+      "id": 10,
+      "category": "單字字彙",
+      "prompt": "An elephant has a long ______.",
+      "options": [
+        "wing",
+        "beak",
+        "trunk",
+        "fin"
+      ],
+      "answer": 2,
+      "translation": "大象有一條長長的鼻子。",
+      "explanation": "大象長長的鼻子叫 trunk。wing 翅膀、beak 鳥嘴、fin 魚鰭，大象都沒有。",
+      "speakText": "An elephant has a long blank.",
+      "vocabNotes": [
+        {
+          "word": "an",
+          "pos": "art.",
+          "meaning": "一（個）（用在母音音開頭的字前）"
+        },
+        {
+          "word": "elephant",
+          "pos": "n.",
+          "meaning": "大象"
+        },
+        {
+          "word": "has",
+          "pos": "v.",
+          "meaning": "有（have 的第三人稱單數）"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "long",
+          "pos": "adj.",
+          "meaning": "長的"
+        },
+        {
+          "word": "trunk",
+          "pos": "n.",
+          "meaning": "象鼻"
+        },
+        {
+          "word": "wing",
+          "pos": "n.",
+          "meaning": "翅膀"
+        },
+        {
+          "word": "beak",
+          "pos": "n.",
+          "meaning": "鳥嘴"
+        },
+        {
+          "word": "fin",
+          "pos": "n.",
+          "meaning": "魚鰭"
+        }
+      ],
+      "grammarNote": "An + 母音開頭的名詞（elephant）；主詞第三人稱單數用 has（有）。"
+    },
+    {
+      "id": 11,
+      "category": "文法句型",
+      "prompt": "This box is ______ than that one.",
+      "options": [
+        "heavier",
+        "heavy",
+        "heaviest",
+        "more heavy"
+      ],
+      "answer": 0,
+      "translation": "這個箱子比那個重。",
+      "explanation": "有 than（比）就要用比較級。heavy 字尾是 y，改 y 為 i 加 -er：heavier。",
+      "speakText": "This box is blank than that one.",
+      "vocabNotes": [
+        {
+          "word": "this",
+          "pos": "pron.",
+          "meaning": "這個（接單數名詞）"
+        },
+        {
+          "word": "box",
+          "pos": "n.",
+          "meaning": "箱子；盒子"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "heavier",
+          "pos": "adj.",
+          "meaning": "比較重的（heavy 的比較級）"
+        },
+        {
+          "word": "than",
+          "pos": "conj.",
+          "meaning": "比"
+        },
+        {
+          "word": "that",
+          "pos": "pron.",
+          "meaning": "那個（接單數名詞）"
+        },
+        {
+          "word": "one",
+          "pos": "pron.",
+          "meaning": "一個（代替前面提過的名詞）"
+        },
+        {
+          "word": "heavy",
+          "pos": "adj.",
+          "meaning": "重的"
+        },
+        {
+          "word": "heaviest",
+          "pos": "adj.",
+          "meaning": "最重的（heavy 的最高級）"
+        },
+        {
+          "word": "more",
+          "pos": "adv.",
+          "meaning": "更（錯誤用法：big、high 不用 more）"
+        },
+        {
+          "word": "that one",
+          "pos": "phr.",
+          "meaning": "那一個"
+        }
+      ],
+      "grammarNote": "比較級句型：A + be + 形容詞-er + than + B；that one 的 one 代替前面的 box。"
+    },
+    {
+      "id": 12,
+      "category": "日常會話",
+      "prompt": "A: \"I'm sorry I'm late.\"  B: \"______\"",
+      "options": [
+        "Yes, please.",
+        "That's OK.",
+        "Good night.",
+        "Me neither."
+      ],
+      "answer": 1,
+      "translation": "A：「對不起，我遲到了。」B：「沒關係。」",
+      "explanation": "對方道歉時，可以回答 That's OK.（沒關係）。",
+      "speakText": "A: \"I'm sorry I'm late.\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "I'm",
+          "pos": "phr.",
+          "meaning": "I am 的縮寫"
+        },
+        {
+          "word": "sorry",
+          "pos": "adj.",
+          "meaning": "抱歉的"
+        },
+        {
+          "word": "late",
+          "pos": "adj.",
+          "meaning": "遲到的；晚的"
+        },
+        {
+          "word": "that's",
+          "pos": "phr.",
+          "meaning": "that is 的縮寫，那是"
+        },
+        {
+          "word": "OK",
+          "pos": "adj.",
+          "meaning": "沒問題的；好的"
+        },
+        {
+          "word": "i'm",
+          "pos": "phr.",
+          "meaning": "I am 的縮寫，我是"
+        },
+        {
+          "word": "that's ok",
+          "pos": "phr.",
+          "meaning": "沒關係"
+        }
+      ],
+      "grammarNote": "I'm sorry + 句子 表示「很抱歉……」；回應道歉用 That's OK. / It's all right."
+    },
+    {
+      "id": 13,
+      "category": "單字字彙",
+      "prompt": "I am ______, so I want some water.",
+      "options": [
+        "sleepy",
+        "thirsty",
+        "angry",
+        "short"
+      ],
+      "answer": 1,
+      "translation": "我口渴，所以我想喝點水。",
+      "explanation": "想喝水是因為口渴 thirsty。sleepy 想睡、angry 生氣、short 矮，都和喝水沒有直接關係。",
+      "speakText": "I am blank, so I want some water.",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "am",
+          "pos": "v.",
+          "meaning": "是（主詞是 I）"
+        },
+        {
+          "word": "thirsty",
+          "pos": "adj.",
+          "meaning": "口渴的"
+        },
+        {
+          "word": "so",
+          "pos": "conj.",
+          "meaning": "所以"
+        },
+        {
+          "word": "want",
+          "pos": "v.",
+          "meaning": "想要"
+        },
+        {
+          "word": "some",
+          "pos": "adj.",
+          "meaning": "一些"
+        },
+        {
+          "word": "water",
+          "pos": "n.",
+          "meaning": "水"
+        },
+        {
+          "word": "sleepy",
+          "pos": "adj.",
+          "meaning": "想睡的"
+        },
+        {
+          "word": "angry",
+          "pos": "adj.",
+          "meaning": "生氣的"
+        },
+        {
+          "word": "short",
+          "pos": "adj.",
+          "meaning": "矮的；短的"
+        }
+      ],
+      "grammarNote": "I am + 形容詞 描述自己的狀態；want some + 名詞 表示「想要一些……」。"
+    },
+    {
+      "id": 14,
+      "category": "文法句型",
+      "prompt": "We ______ go to the park tomorrow.",
+      "options": [
+        "will",
+        "did",
+        "were",
+        "have"
+      ],
+      "answer": 0,
+      "translation": "我們明天會去公園。",
+      "explanation": "tomorrow（明天）是未來，要用 will + 原形動詞。",
+      "speakText": "We blank go to the park tomorrow.",
+      "vocabNotes": [
+        {
+          "word": "we",
+          "pos": "pron.",
+          "meaning": "我們"
+        },
+        {
+          "word": "will",
+          "pos": "aux.",
+          "meaning": "將會（表示未來）"
+        },
+        {
+          "word": "go",
+          "pos": "v.",
+          "meaning": "去"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "park",
+          "pos": "n.",
+          "meaning": "公園"
+        },
+        {
+          "word": "tomorrow",
+          "pos": "adv.",
+          "meaning": "明天"
+        },
+        {
+          "word": "did",
+          "pos": "aux.",
+          "meaning": "（過去式助動詞，用於問句、否定句）"
+        },
+        {
+          "word": "were",
+          "pos": "v.",
+          "meaning": "是（be 的過去式，you/we/they）"
+        },
+        {
+          "word": "have",
+          "pos": "v.",
+          "meaning": "有；吃；進行（活動）"
+        },
+        {
+          "word": "go to",
+          "pos": "phr.",
+          "meaning": "去（某地）"
+        }
+      ],
+      "grammarNote": "未來式：will + 原形動詞，表示「將會……」。"
+    },
+    {
+      "id": 15,
+      "category": "日常會話",
+      "prompt": "A: \"Happy birthday!\"  B: \"______\"",
+      "options": [
+        "You too.",
+        "Thank you!",
+        "I'm sorry.",
+        "Good job."
+      ],
+      "answer": 1,
+      "translation": "A：「生日快樂！」B：「謝謝你！」",
+      "explanation": "別人祝你生日快樂，要回答 Thank you!",
+      "speakText": "A: \"Happy birthday!\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "happy",
+          "pos": "adj.",
+          "meaning": "快樂的；開心的"
+        },
+        {
+          "word": "birthday",
+          "pos": "n.",
+          "meaning": "生日"
+        },
+        {
+          "word": "thank",
+          "pos": "v.",
+          "meaning": "感謝"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "happy birthday",
+          "pos": "phr.",
+          "meaning": "生日快樂"
+        }
+      ],
+      "grammarNote": "收到祝福時回答 Thank you!；Happy + 節日 表示「……快樂」。"
+    },
+    {
+      "id": 16,
+      "category": "單字字彙",
+      "prompt": "The opposite of \"cheap\" is ______.",
+      "options": [
+        "easy",
+        "young",
+        "expensive",
+        "empty"
+      ],
+      "answer": 2,
+      "translation": "「便宜的」的相反詞是「昂貴的」。",
+      "explanation": "cheap（便宜的）的相反是 expensive（昂貴的）。easy 簡單、young 年輕、empty 空的都不是反義詞。",
+      "speakText": "The opposite of \"cheap\" is blank.",
+      "vocabNotes": [
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "opposite",
+          "pos": "n.",
+          "meaning": "相反；相反詞"
+        },
+        {
+          "word": "of",
+          "pos": "prep.",
+          "meaning": "……的"
+        },
+        {
+          "word": "cheap",
+          "pos": "adj.",
+          "meaning": "便宜的"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "meaning": "昂貴的"
+        },
+        {
+          "word": "easy",
+          "pos": "adj.",
+          "meaning": "簡單的"
+        },
+        {
+          "word": "young",
+          "pos": "adj.",
+          "meaning": "年輕的"
+        },
+        {
+          "word": "empty",
+          "pos": "adj.",
+          "meaning": "空的"
+        },
+        {
+          "word": "the opposite of",
+          "pos": "phr.",
+          "meaning": "……的相反"
+        }
+      ],
+      "grammarNote": "The opposite of + 字 + is + 字 表示「……的相反是……」。"
+    },
+    {
+      "id": 17,
+      "category": "文法句型",
+      "prompt": "Can you ______ me, please?",
+      "options": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "answer": 0,
+      "translation": "你可以幫我嗎？",
+      "explanation": "Can 是助動詞，後面接原形動詞 help。",
+      "speakText": "Can you blank me, please?",
+      "vocabNotes": [
+        {
+          "word": "can",
+          "pos": "aux.",
+          "meaning": "能；會；可以"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "help",
+          "pos": "v.",
+          "meaning": "幫助"
+        },
+        {
+          "word": "me",
+          "pos": "pron.",
+          "meaning": "我（受詞）"
+        },
+        {
+          "word": "please",
+          "pos": "adv.",
+          "meaning": "請"
+        },
+        {
+          "word": "helps",
+          "pos": "v.",
+          "meaning": "幫助（help 的第三人稱單數）"
+        },
+        {
+          "word": "helped",
+          "pos": "v.",
+          "meaning": "幫助（help 的過去式）"
+        },
+        {
+          "word": "helping",
+          "pos": "v.",
+          "meaning": "幫助（help 的 V-ing／動名詞）"
+        },
+        {
+          "word": "can you",
+          "pos": "phr.",
+          "meaning": "你可以……嗎？"
+        }
+      ],
+      "grammarNote": "Can you + 原形動詞 …? 用來請求別人「你可以……嗎？」。"
+    },
+    {
+      "id": 18,
+      "category": "日常會話",
+      "prompt": "A: \"What do you do on weekends?\"  B: \"______\"",
+      "options": [
+        "I usually play tennis.",
+        "It's Saturday.",
+        "I'm ten.",
+        "Yes, I am."
+      ],
+      "answer": 0,
+      "translation": "A：「你週末都做什麼？」B：「我通常打網球。」",
+      "explanation": "問週末做什麼活動，要回答活動：I usually play tennis.",
+      "speakText": "A: \"What do you do on weekends?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "what",
+          "pos": "pron.",
+          "meaning": "什麼"
+        },
+        {
+          "word": "do",
+          "pos": "aux.",
+          "meaning": "（助動詞，用於問句、否定句）"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "on",
+          "pos": "prep.",
+          "meaning": "在……上；在（星期幾）"
+        },
+        {
+          "word": "weekends",
+          "pos": "n.",
+          "meaning": "週末（weekend 的複數）"
+        },
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "usually",
+          "pos": "adv.",
+          "meaning": "通常"
+        },
+        {
+          "word": "play",
+          "pos": "v.",
+          "meaning": "玩；打（球）"
+        },
+        {
+          "word": "tennis",
+          "pos": "n.",
+          "meaning": "網球"
+        },
+        {
+          "word": "on weekends",
+          "pos": "phr.",
+          "meaning": "在週末"
+        },
+        {
+          "word": "play tennis",
+          "pos": "phr.",
+          "meaning": "打網球"
+        }
+      ],
+      "grammarNote": "What do you do + 時間？ 問習慣做的事；usually（通常）放在一般動詞前。"
+    },
+    {
+      "id": 19,
+      "category": "單字字彙",
+      "prompt": "My mother's brother is my ______.",
+      "options": [
+        "uncle",
+        "aunt",
+        "cousin",
+        "nephew"
+      ],
+      "answer": 0,
+      "translation": "我媽媽的兄弟是我的舅舅。",
+      "explanation": "媽媽的兄弟是 uncle（舅舅／叔叔）。aunt 阿姨、cousin 堂表兄弟姊妹、nephew 姪子／外甥。",
+      "speakText": "My mother's brother is my blank.",
+      "vocabNotes": [
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "mother's",
+          "pos": "n.",
+          "meaning": "媽媽的（mother 的所有格）"
+        },
+        {
+          "word": "brother",
+          "pos": "n.",
+          "meaning": "哥哥；弟弟"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "uncle",
+          "pos": "n.",
+          "meaning": "舅舅；叔叔；伯伯"
+        },
+        {
+          "word": "aunt",
+          "pos": "n.",
+          "meaning": "阿姨；姑姑；嬸嬸"
+        },
+        {
+          "word": "cousin",
+          "pos": "n.",
+          "meaning": "表／堂兄弟姊妹"
+        },
+        {
+          "word": "nephew",
+          "pos": "n.",
+          "meaning": "姪子；外甥"
+        }
+      ],
+      "grammarNote": "名詞 + 's 表示所有格「……的」：my mother's brother 我媽媽的兄弟。"
+    },
+    {
+      "id": 20,
+      "category": "文法句型",
+      "prompt": "He is good ______ drawing.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answer": 2,
+      "translation": "他很擅長畫畫。",
+      "explanation": "「擅長……」的固定說法是 be good at，介係詞用 at。",
+      "speakText": "He is good blank drawing.",
+      "vocabNotes": [
+        {
+          "word": "he",
+          "pos": "pron.",
+          "meaning": "他"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "good",
+          "pos": "adj.",
+          "meaning": "好的"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在（某時間點、某地點）"
+        },
+        {
+          "word": "drawing",
+          "pos": "n./v.",
+          "meaning": "畫畫（draw 的 -ing 形）"
+        },
+        {
+          "word": "on",
+          "pos": "prep.",
+          "meaning": "在……上；在（星期幾）"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "for",
+          "pos": "prep.",
+          "meaning": "為了；因為（thank you for）"
+        },
+        {
+          "word": "be good at",
+          "pos": "phr.",
+          "meaning": "擅長……"
+        }
+      ],
+      "grammarNote": "be good at + 名詞／動詞-ing 表示「擅長……」；介係詞後的動詞要加 -ing。"
+    },
+    {
+      "id": 21,
+      "category": "日常會話",
+      "prompt": "A: \"How do you go to school?\"  B: \"______\"",
+      "options": [
+        "At eight.",
+        "By bus.",
+        "With apples.",
+        "It's big."
+      ],
+      "answer": 1,
+      "translation": "A：「你怎麼去上學？」B：「搭公車。」",
+      "explanation": "How 問方式，回答交通工具：By bus.",
+      "speakText": "A: \"How do you go to school?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "how",
+          "pos": "adv.",
+          "meaning": "多少；如何"
+        },
+        {
+          "word": "do",
+          "pos": "aux.",
+          "meaning": "（助動詞，用於問句、否定句）"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "go",
+          "pos": "v.",
+          "meaning": "去"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "school",
+          "pos": "n.",
+          "meaning": "學校"
+        },
+        {
+          "word": "by",
+          "pos": "prep.",
+          "meaning": "搭乘（交通工具）；藉由"
+        },
+        {
+          "word": "bus",
+          "pos": "n.",
+          "meaning": "公車"
+        },
+        {
+          "word": "go to school",
+          "pos": "phr.",
+          "meaning": "去上學"
+        },
+        {
+          "word": "by bus",
+          "pos": "phr.",
+          "meaning": "搭公車"
+        }
+      ],
+      "grammarNote": "How do you + 動詞？ 問方法；by + 交通工具（不加 a / the）表示搭乘方式。"
+    },
+    {
+      "id": 22,
+      "category": "單字字彙",
+      "prompt": "We cut paper with ______.",
+      "options": [
+        "scissors",
+        "spoons",
+        "socks",
+        "stamps"
+      ],
+      "answer": 0,
+      "translation": "我們用剪刀剪紙。",
+      "explanation": "剪紙要用剪刀 scissors。spoons 湯匙、socks 襪子、stamps 郵票都不能剪紙。",
+      "speakText": "We cut paper with blank.",
+      "vocabNotes": [
+        {
+          "word": "we",
+          "pos": "pron.",
+          "meaning": "我們"
+        },
+        {
+          "word": "cut",
+          "pos": "v.",
+          "meaning": "剪；切"
+        },
+        {
+          "word": "paper",
+          "pos": "n.",
+          "meaning": "紙"
+        },
+        {
+          "word": "with",
+          "pos": "prep.",
+          "meaning": "用（某工具）；和"
+        },
+        {
+          "word": "scissors",
+          "pos": "n.",
+          "meaning": "剪刀"
+        },
+        {
+          "word": "spoons",
+          "pos": "n.",
+          "meaning": "湯匙（複數）"
+        },
+        {
+          "word": "socks",
+          "pos": "n.",
+          "meaning": "襪子（複數）"
+        },
+        {
+          "word": "stamps",
+          "pos": "n.",
+          "meaning": "郵票（stamp 的複數）"
+        }
+      ],
+      "grammarNote": "with + 工具 表示「用……（工具）」；scissors 永遠用複數形。"
+    },
+    {
+      "id": 23,
+      "category": "文法句型",
+      "prompt": "Ann has two little ______.",
+      "options": [
+        "sister",
+        "sister's",
+        "sisters",
+        "a sister"
+      ],
+      "answer": 2,
+      "translation": "安有兩個妹妹。",
+      "explanation": "two 後面要接複數名詞，sister 加 -s 變 sisters。",
+      "speakText": "Ann has two little blank.",
+      "vocabNotes": [
+        {
+          "word": "Ann",
+          "pos": "n.",
+          "meaning": "安（人名）"
+        },
+        {
+          "word": "has",
+          "pos": "v.",
+          "meaning": "有（have 的第三人稱單數）"
+        },
+        {
+          "word": "two",
+          "pos": "num.",
+          "meaning": "二"
+        },
+        {
+          "word": "little",
+          "pos": "adj.",
+          "meaning": "小的；年幼的"
+        },
+        {
+          "word": "sisters",
+          "pos": "n.",
+          "meaning": "姊妹（sister 的複數）"
+        },
+        {
+          "word": "sister",
+          "pos": "n.",
+          "meaning": "姊姊；妹妹"
+        },
+        {
+          "word": "sister's",
+          "pos": "n.",
+          "meaning": "姊姊（妹妹）的"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "little sister",
+          "pos": "phr.",
+          "meaning": "妹妹"
+        }
+      ],
+      "grammarNote": "數字（二以上）+ 可數名詞複數；主詞 Ann 是第三人稱單數，「有」用 has。"
+    },
+    {
+      "id": 24,
+      "category": "日常會話",
+      "prompt": "A: \"Would you like some cake?\"  B: \"______\"",
+      "options": [
+        "Yes, I am.",
+        "Yes, please.",
+        "No, it isn't.",
+        "It's here."
+      ],
+      "answer": 1,
+      "translation": "A：「你想要來點蛋糕嗎？」B：「好的，麻煩你。」",
+      "explanation": "Would you like …? 是禮貌地詢問要不要，接受時說 Yes, please.",
+      "speakText": "A: \"Would you like some cake?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "would",
+          "pos": "aux.",
+          "meaning": "（would like 想要；禮貌用法）"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "like",
+          "pos": "v.",
+          "meaning": "喜歡；（what's ... like）像什麼樣子"
+        },
+        {
+          "word": "some",
+          "pos": "adj.",
+          "meaning": "一些"
+        },
+        {
+          "word": "cake",
+          "pos": "n.",
+          "meaning": "蛋糕"
+        },
+        {
+          "word": "yes",
+          "pos": "adv.",
+          "meaning": "是的"
+        },
+        {
+          "word": "please",
+          "pos": "adv.",
+          "meaning": "請"
+        },
+        {
+          "word": "would you like",
+          "pos": "phr.",
+          "meaning": "你想要……嗎？"
+        }
+      ],
+      "grammarNote": "Would you like + 東西？ 表示「你想要……嗎？」；回答 Yes, please. / No, thank you."
+    },
+    {
+      "id": 25,
+      "category": "單字字彙",
+      "prompt": "Monday, Tuesday, ______, Thursday.",
+      "options": [
+        "Friday",
+        "Sunday",
+        "Saturday",
+        "Wednesday"
+      ],
+      "answer": 3,
+      "translation": "星期一、星期二、星期三、星期四。",
+      "explanation": "星期二和星期四中間是星期三 Wednesday。",
+      "speakText": "Monday, Tuesday, blank, Thursday.",
+      "vocabNotes": [
+        {
+          "word": "Monday",
+          "pos": "n.",
+          "meaning": "星期一"
+        },
+        {
+          "word": "Tuesday",
+          "pos": "n.",
+          "meaning": "星期二"
+        },
+        {
+          "word": "Wednesday",
+          "pos": "n.",
+          "meaning": "星期三"
+        },
+        {
+          "word": "Thursday",
+          "pos": "n.",
+          "meaning": "星期四"
+        },
+        {
+          "word": "Friday",
+          "pos": "n.",
+          "meaning": "星期五"
+        },
+        {
+          "word": "Sunday",
+          "pos": "n.",
+          "meaning": "星期日"
+        },
+        {
+          "word": "Saturday",
+          "pos": "n.",
+          "meaning": "星期六"
+        }
+      ],
+      "grammarNote": "星期的名稱第一個字母一定要大寫，例如 Monday、Tuesday。"
+    },
+    {
+      "id": 26,
+      "category": "文法句型",
+      "prompt": "Mary is the ______ girl in our class.",
+      "options": [
+        "taller",
+        "tall",
+        "tallest",
+        "most tall"
+      ],
+      "answer": 2,
+      "translation": "瑪莉是我們班上最高的女生。",
+      "explanation": "the + 形容詞-est + in + 團體 表示「……中最……」，所以用最高級 tallest。",
+      "speakText": "Mary is the blank girl in our class.",
+      "vocabNotes": [
+        {
+          "word": "Mary",
+          "pos": "n.",
+          "meaning": "瑪莉（人名）"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "tallest",
+          "pos": "adj.",
+          "meaning": "最高的（tall 的最高級）"
+        },
+        {
+          "word": "girl",
+          "pos": "n.",
+          "meaning": "女孩"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "our",
+          "pos": "pron.",
+          "meaning": "我們的"
+        },
+        {
+          "word": "class",
+          "pos": "n.",
+          "meaning": "班級；課"
+        },
+        {
+          "word": "taller",
+          "pos": "adj.",
+          "meaning": "比較高的（tall 的比較級）"
+        },
+        {
+          "word": "tall",
+          "pos": "adj.",
+          "meaning": "高的"
+        },
+        {
+          "word": "most",
+          "pos": "adv.",
+          "meaning": "最（用於最高級）"
+        },
+        {
+          "word": "in our class",
+          "pos": "phr.",
+          "meaning": "在我們班上"
+        }
+      ],
+      "grammarNote": "最高級句型：the + 形容詞-est + 名詞 + in + 範圍。"
+    },
+    {
+      "id": 27,
+      "category": "日常會話",
+      "prompt": "A: \"Excuse me, where is the bus stop?\"  B: \"______\"",
+      "options": [
+        "It's next to the bank.",
+        "It's ten o'clock.",
+        "I'm not hungry.",
+        "It's very cold."
+      ],
+      "answer": 0,
+      "translation": "A：「不好意思，公車站在哪裡？」B：「在銀行旁邊。」",
+      "explanation": "Where 問地點，回答位置：next to the bank（在銀行旁邊）。",
+      "speakText": "A: \"Excuse me, where is the bus stop?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "excuse",
+          "pos": "v.",
+          "meaning": "原諒（excuse me 不好意思）"
+        },
+        {
+          "word": "me",
+          "pos": "pron.",
+          "meaning": "我（受詞）"
+        },
+        {
+          "word": "where",
+          "pos": "adv.",
+          "meaning": "哪裡"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "bus",
+          "pos": "n.",
+          "meaning": "公車"
+        },
+        {
+          "word": "stop",
+          "pos": "n.",
+          "meaning": "（公車）站；停止"
+        },
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫"
+        },
+        {
+          "word": "next",
+          "pos": "adj.",
+          "meaning": "（next to）在……旁邊"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "bank",
+          "pos": "n.",
+          "meaning": "銀行"
+        },
+        {
+          "word": "excuse me",
+          "pos": "phr.",
+          "meaning": "不好意思；打擾一下"
+        },
+        {
+          "word": "bus stop",
+          "pos": "phr.",
+          "meaning": "公車站"
+        },
+        {
+          "word": "next to",
+          "pos": "phr.",
+          "meaning": "在……旁邊"
+        },
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫，它是"
+        }
+      ],
+      "grammarNote": "Excuse me 用來禮貌地開口問人；next to + 地點 表示「在……旁邊」。"
+    },
+    {
+      "id": 28,
+      "category": "單字字彙",
+      "prompt": "The sun comes up in the ______.",
+      "options": [
+        "night",
+        "morning",
+        "evening",
+        "midnight"
+      ],
+      "answer": 1,
+      "translation": "太陽在早上升起。",
+      "explanation": "太陽在早上 morning 升起。night 晚上、evening 傍晚、midnight 半夜都看不到日出。",
+      "speakText": "The sun comes up in the blank.",
+      "vocabNotes": [
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "sun",
+          "pos": "n.",
+          "meaning": "太陽"
+        },
+        {
+          "word": "comes",
+          "pos": "v.",
+          "meaning": "來（come 的第三人稱單數）"
+        },
+        {
+          "word": "up",
+          "pos": "adv.",
+          "meaning": "向上（wake up 醒來）"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "morning",
+          "pos": "n.",
+          "meaning": "早上"
+        },
+        {
+          "word": "night",
+          "pos": "n.",
+          "meaning": "晚上；夜晚"
+        },
+        {
+          "word": "evening",
+          "pos": "n.",
+          "meaning": "傍晚；晚上"
+        },
+        {
+          "word": "midnight",
+          "pos": "n.",
+          "meaning": "半夜；午夜"
+        },
+        {
+          "word": "come up",
+          "pos": "phr.",
+          "meaning": "（太陽）升起"
+        },
+        {
+          "word": "in the morning",
+          "pos": "phr.",
+          "meaning": "在早上"
+        }
+      ],
+      "grammarNote": "The sun 是單數主詞，動詞加 -s（comes）；in the morning 表示「在早上」。"
+    },
+    {
+      "id": 29,
+      "category": "文法句型",
+      "prompt": "Don't ______ in the library.",
+      "options": [
+        "runs",
+        "run",
+        "running",
+        "ran"
+      ],
+      "answer": 1,
+      "translation": "不要在圖書館裡跑。",
+      "explanation": "Don't 是否定祈使句，後面接原形動詞 run。",
+      "speakText": "Don't blank in the library.",
+      "vocabNotes": [
+        {
+          "word": "don't",
+          "pos": "aux.",
+          "meaning": "do not 的縮寫，不要"
+        },
+        {
+          "word": "run",
+          "pos": "v.",
+          "meaning": "跑"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "library",
+          "pos": "n.",
+          "meaning": "圖書館"
+        },
+        {
+          "word": "runs",
+          "pos": "v.",
+          "meaning": "跑（run 的第三人稱單數）"
+        },
+        {
+          "word": "running",
+          "pos": "v.",
+          "meaning": "跑（run 的 -ing 形）"
+        },
+        {
+          "word": "ran",
+          "pos": "v.",
+          "meaning": "跑（run 的過去式）"
+        }
+      ],
+      "grammarNote": "否定祈使句：Don't + 原形動詞，表示「不要……」。"
+    },
+    {
+      "id": 30,
+      "category": "日常會話",
+      "prompt": "A: \"Let's go to the beach!\"  B: \"______\"",
+      "options": [
+        "You're welcome.",
+        "I'm sorry to hear that.",
+        "Good idea!",
+        "Nice to meet you."
+      ],
+      "answer": 2,
+      "translation": "A：「我們去海邊吧！」B：「好主意！」",
+      "explanation": "Let's … 是邀請或提議，同意時說 Good idea!",
+      "speakText": "A: \"Let's go to the beach!\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "let's",
+          "pos": "phr.",
+          "meaning": "let us 的縮寫，我們一起……吧"
+        },
+        {
+          "word": "go",
+          "pos": "v.",
+          "meaning": "去"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "beach",
+          "pos": "n.",
+          "meaning": "海邊；沙灘"
+        },
+        {
+          "word": "good",
+          "pos": "adj.",
+          "meaning": "好的"
+        },
+        {
+          "word": "idea",
+          "pos": "n.",
+          "meaning": "主意；想法"
+        },
+        {
+          "word": "let's",
+          "pos": "phr.",
+          "meaning": "let us 的縮寫，我們一起……吧"
+        },
+        {
+          "word": "go to the beach",
+          "pos": "phr.",
+          "meaning": "去海邊"
+        },
+        {
+          "word": "good idea",
+          "pos": "phr.",
+          "meaning": "好主意"
+        }
+      ],
+      "grammarNote": "Let's + 原形動詞 表示「我們一起……吧」；go to the beach 是「去海邊」。"
+    },
+    {
+      "id": 31,
+      "category": "單字字彙",
+      "prompt": "I write my homework in a ______.",
+      "options": [
+        "mirror",
+        "basket",
+        "bottle",
+        "notebook"
+      ],
+      "answer": 3,
+      "translation": "我把功課寫在筆記本裡。",
+      "explanation": "寫功課要寫在筆記本 notebook 裡。mirror 鏡子、basket 籃子、bottle 瓶子都不能寫字。",
+      "speakText": "I write my homework in a blank.",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "write",
+          "pos": "v.",
+          "meaning": "寫"
+        },
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "homework",
+          "pos": "n.",
+          "meaning": "作業；功課"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "notebook",
+          "pos": "n.",
+          "meaning": "筆記本"
+        },
+        {
+          "word": "mirror",
+          "pos": "n.",
+          "meaning": "鏡子"
+        },
+        {
+          "word": "basket",
+          "pos": "n.",
+          "meaning": "籃子"
+        },
+        {
+          "word": "bottle",
+          "pos": "n.",
+          "meaning": "瓶子"
+        }
+      ],
+      "grammarNote": "write + 東西 + in + 地方 表示「把……寫在……裡」。"
+    },
+    {
+      "id": 32,
+      "category": "文法句型",
+      "prompt": "Where ______ you yesterday?",
+      "options": [
+        "was",
+        "are",
+        "did",
+        "were"
+      ],
+      "answer": 3,
+      "translation": "你昨天在哪裡？",
+      "explanation": "yesterday 是過去時間，主詞 you 的 be 動詞過去式是 were。",
+      "speakText": "Where blank you yesterday?",
+      "vocabNotes": [
+        {
+          "word": "where",
+          "pos": "adv.",
+          "meaning": "哪裡"
+        },
+        {
+          "word": "were",
+          "pos": "v.",
+          "meaning": "是（be 的過去式，you/we/they）"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "yesterday",
+          "pos": "adv.",
+          "meaning": "昨天"
+        },
+        {
+          "word": "was",
+          "pos": "v.",
+          "meaning": "是（be 的過去式，I/he/she/it）"
+        },
+        {
+          "word": "are",
+          "pos": "v.",
+          "meaning": "是（主詞是 you、we、they 或複數）"
+        },
+        {
+          "word": "did",
+          "pos": "aux.",
+          "meaning": "（過去式助動詞，用於問句、否定句）"
+        }
+      ],
+      "grammarNote": "Where + be 動詞 + 主詞 ？問「在哪裡」；you 的 be 動詞過去式一律用 were。"
+    },
+    {
+      "id": 33,
+      "category": "日常會話",
+      "prompt": "A: \"I have a bad cold.\"  B: \"______\"",
+      "options": [
+        "Good idea!",
+        "I'm sorry to hear that.",
+        "Congratulations!",
+        "Here you are."
+      ],
+      "answer": 1,
+      "translation": "A：「我得了重感冒。」B：「聽到這個我很難過。」",
+      "explanation": "對方生病，表達關心說 I'm sorry to hear that.",
+      "speakText": "A: \"I have a bad cold.\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "have",
+          "pos": "v.",
+          "meaning": "有；吃；進行（活動）"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "bad",
+          "pos": "adj.",
+          "meaning": "嚴重的；壞的"
+        },
+        {
+          "word": "cold",
+          "pos": "adj.",
+          "meaning": "冷的"
+        },
+        {
+          "word": "I'm",
+          "pos": "phr.",
+          "meaning": "I am 的縮寫"
+        },
+        {
+          "word": "sorry",
+          "pos": "adj.",
+          "meaning": "抱歉的"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "hear",
+          "pos": "v.",
+          "meaning": "聽到"
+        },
+        {
+          "word": "that",
+          "pos": "pron.",
+          "meaning": "那個（接單數名詞）"
+        },
+        {
+          "word": "have a cold",
+          "pos": "phr.",
+          "meaning": "感冒"
+        },
+        {
+          "word": "i'm",
+          "pos": "phr.",
+          "meaning": "I am 的縮寫，我是"
+        },
+        {
+          "word": "sorry to hear that",
+          "pos": "phr.",
+          "meaning": "聽到這件事很遺憾"
+        }
+      ],
+      "grammarNote": "have a cold 表示「感冒」；I'm sorry to hear that. 用來回應壞消息。"
+    },
+    {
+      "id": 34,
+      "category": "單字字彙",
+      "prompt": "A ______ can fly high in the sky.",
+      "options": [
+        "fish",
+        "bird",
+        "cow",
+        "pig"
+      ],
+      "answer": 1,
+      "translation": "鳥可以在天空中飛得很高。",
+      "explanation": "會在天空飛的是鳥 bird。fish 魚、cow 母牛、pig 豬都不會飛。",
+      "speakText": "A blank can fly high in the sky.",
+      "vocabNotes": [
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "bird",
+          "pos": "n.",
+          "meaning": "鳥"
+        },
+        {
+          "word": "can",
+          "pos": "aux.",
+          "meaning": "能；會；可以"
+        },
+        {
+          "word": "fly",
+          "pos": "v.",
+          "meaning": "飛；搭飛機"
+        },
+        {
+          "word": "high",
+          "pos": "adj.",
+          "meaning": "高的"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "sky",
+          "pos": "n.",
+          "meaning": "天空"
+        },
+        {
+          "word": "fish",
+          "pos": "n.",
+          "meaning": "魚"
+        },
+        {
+          "word": "cow",
+          "pos": "n.",
+          "meaning": "牛；母牛"
+        },
+        {
+          "word": "pig",
+          "pos": "n.",
+          "meaning": "豬"
+        },
+        {
+          "word": "in the sky",
+          "pos": "phr.",
+          "meaning": "在天空中"
+        }
+      ],
+      "grammarNote": "can + 原形動詞 表示「能夠……」；high 在這裡當副詞「高高地」。"
+    },
+    {
+      "id": 35,
+      "category": "文法句型",
+      "prompt": "My sister ______ like fish.",
+      "options": [
+        "don't",
+        "isn't",
+        "aren't",
+        "doesn't"
+      ],
+      "answer": 3,
+      "translation": "我妹妹不喜歡魚。",
+      "explanation": "My sister 是第三人稱單數，一般動詞 like 的否定要用 doesn't + 原形動詞。",
+      "speakText": "My sister blank like fish.",
+      "vocabNotes": [
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "sister",
+          "pos": "n.",
+          "meaning": "姊姊；妹妹"
+        },
+        {
+          "word": "doesn't",
+          "pos": "aux.",
+          "meaning": "does not 的縮寫"
+        },
+        {
+          "word": "like",
+          "pos": "v.",
+          "meaning": "喜歡；（what's ... like）像什麼樣子"
+        },
+        {
+          "word": "fish",
+          "pos": "n.",
+          "meaning": "魚"
+        },
+        {
+          "word": "don't",
+          "pos": "aux.",
+          "meaning": "do not 的縮寫，不要"
+        },
+        {
+          "word": "isn't",
+          "pos": "v.",
+          "meaning": "is not 的縮寫，不是"
+        },
+        {
+          "word": "aren't",
+          "pos": "aux.",
+          "meaning": "are not 的縮寫"
+        }
+      ],
+      "grammarNote": "第三人稱單數主詞 + doesn't + 原形動詞，表示否定。"
+    },
+    {
+      "id": 36,
+      "category": "日常會話",
+      "prompt": "A: \"Who is that woman?\"  B: \"______\"",
+      "options": [
+        "She's fine.",
+        "She's my aunt.",
+        "It's a cat.",
+        "Yes, she is."
+      ],
+      "answer": 1,
+      "translation": "A：「那位女士是誰？」B：「她是我的阿姨。」",
+      "explanation": "Who 問人是誰，要回答身分：She's my aunt.",
+      "speakText": "A: \"Who is that woman?\"  B: \"blank\"",
+      "vocabNotes": [
+        {
+          "word": "who",
+          "pos": "pron.",
+          "meaning": "誰"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "that",
+          "pos": "pron.",
+          "meaning": "那個（接單數名詞）"
+        },
+        {
+          "word": "woman",
+          "pos": "n.",
+          "meaning": "女人；女士"
+        },
+        {
+          "word": "she's",
+          "pos": "phr.",
+          "meaning": "she is 的縮寫，她是"
+        },
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "aunt",
+          "pos": "n.",
+          "meaning": "阿姨；姑姑；嬸嬸"
+        },
+        {
+          "word": "she's",
+          "pos": "phr.",
+          "meaning": "she is 的縮寫，她是"
+        }
+      ],
+      "grammarNote": "Who is + 人？ 問「……是誰」；She's 是 She is 的縮寫。"
+    },
+    {
+      "id": 37,
+      "category": "單字字彙",
+      "prompt": "Please turn off the ______ when you leave the room.",
+      "options": [
+        "chair",
+        "light",
+        "floor",
+        "window"
+      ],
+      "answer": 1,
+      "translation": "你離開房間時請關燈。",
+      "explanation": "可以 turn off（關掉）的是電燈 light。chair 椅子、floor 地板、window 窗戶不能用 turn off。",
+      "speakText": "Please turn off the blank when you leave the room.",
+      "vocabNotes": [
+        {
+          "word": "please",
+          "pos": "adv.",
+          "meaning": "請"
+        },
+        {
+          "word": "turn",
+          "pos": "v.",
+          "meaning": "轉動；（turn on／off）打開／關掉"
+        },
+        {
+          "word": "off",
+          "pos": "adv.",
+          "meaning": "（turn off）關掉"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "light",
+          "pos": "n.",
+          "meaning": "燈；光"
+        },
+        {
+          "word": "when",
+          "pos": "conj.",
+          "meaning": "當……的時候"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "leave",
+          "pos": "v.",
+          "meaning": "離開"
+        },
+        {
+          "word": "room",
+          "pos": "n.",
+          "meaning": "房間"
+        },
+        {
+          "word": "chair",
+          "pos": "n.",
+          "meaning": "椅子"
+        },
+        {
+          "word": "floor",
+          "pos": "n.",
+          "meaning": "地板"
+        },
+        {
+          "word": "window",
+          "pos": "n.",
+          "meaning": "窗戶"
+        },
+        {
+          "word": "turn off",
+          "pos": "phr.",
+          "meaning": "關掉（電器）"
+        }
+      ],
+      "grammarNote": "Please + 原形動詞 是禮貌請求；when + 句子 表示「當……的時候」。"
+    },
+    {
+      "id": 38,
+      "category": "文法句型",
+      "prompt": "I am going ______ my grandma this weekend.",
+      "options": [
+        "to visit",
+        "visit",
+        "visits",
+        "visited"
+      ],
+      "answer": 0,
+      "translation": "我這個週末要去拜訪我的奶奶。",
+      "explanation": "be going to + 原形動詞 表示打算做某事，所以是 to visit。",
+      "speakText": "I am going blank my grandma this weekend.",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "am",
+          "pos": "v.",
+          "meaning": "是（主詞是 I）"
+        },
+        {
+          "word": "going",
+          "pos": "v.",
+          "meaning": "去（go 的 V-ing）"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "visit",
+          "pos": "v.",
+          "meaning": "拜訪"
+        },
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "grandma",
+          "pos": "n.",
+          "meaning": "奶奶；外婆"
+        },
+        {
+          "word": "this",
+          "pos": "pron.",
+          "meaning": "這個（接單數名詞）"
+        },
+        {
+          "word": "weekend",
+          "pos": "n.",
+          "meaning": "週末"
+        },
+        {
+          "word": "visits",
+          "pos": "v.",
+          "meaning": "拜訪（visit 的第三人稱單數）"
+        },
+        {
+          "word": "visited",
+          "pos": "v.",
+          "meaning": "拜訪（visit 的過去式）"
+        },
+        {
+          "word": "be going to",
+          "pos": "phr.",
+          "meaning": "打算；將要"
+        },
+        {
+          "word": "this weekend",
+          "pos": "phr.",
+          "meaning": "這個週末"
+        }
+      ],
+      "grammarNote": "be going to + 原形動詞：表示「打算／將要……」。"
+    },
+    {
+      "id": 39,
+      "category": "單字字彙",
+      "prompt": "We see many paintings at the ______.",
+      "options": [
+        "bank",
+        "airport",
+        "museum",
+        "supermarket"
+      ],
+      "answer": 2,
+      "translation": "我們在博物館看到很多畫作。",
+      "explanation": "展示很多畫的地方是博物館 museum。bank 銀行、airport 機場、supermarket 超市主要不是看畫的地方。",
+      "speakText": "We see many paintings at the blank.",
+      "vocabNotes": [
+        {
+          "word": "we",
+          "pos": "pron.",
+          "meaning": "我們"
+        },
+        {
+          "word": "see",
+          "pos": "v.",
+          "meaning": "看見"
+        },
+        {
+          "word": "many",
+          "pos": "adj.",
+          "meaning": "許多的（接可數複數名詞）"
+        },
+        {
+          "word": "paintings",
+          "pos": "n.",
+          "meaning": "畫作（painting 的複數）"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在（某時間點、某地點）"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "museum",
+          "pos": "n.",
+          "meaning": "博物館"
+        },
+        {
+          "word": "bank",
+          "pos": "n.",
+          "meaning": "銀行"
+        },
+        {
+          "word": "airport",
+          "pos": "n.",
+          "meaning": "機場"
+        },
+        {
+          "word": "supermarket",
+          "pos": "n.",
+          "meaning": "超級市場"
+        }
+      ],
+      "grammarNote": "many + 可數名詞複數 表示「很多……」；at the + 地點 表示「在……」。"
+    },
+    {
+      "id": 40,
+      "category": "文法句型",
+      "prompt": "Look! The birds ______ in the tree.",
+      "options": [
+        "is singing",
+        "sang",
+        "sings",
+        "are singing"
+      ],
+      "answer": 3,
+      "translation": "你看！鳥兒正在樹上唱歌。",
+      "explanation": "Look! 表示此刻正在發生，用現在進行式；The birds 是複數，用 are singing。",
+      "speakText": "Look! The birds blank in the tree.",
+      "vocabNotes": [
+        {
+          "word": "look",
+          "pos": "v.",
+          "meaning": "看"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "birds",
+          "pos": "n.",
+          "meaning": "鳥（複數）"
+        },
+        {
+          "word": "are",
+          "pos": "v.",
+          "meaning": "是（主詞是 you、we、they 或複數）"
+        },
+        {
+          "word": "singing",
+          "pos": "v.",
+          "meaning": "唱歌（sing 的 -ing 形）"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "tree",
+          "pos": "n.",
+          "meaning": "樹"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "sang",
+          "pos": "v.",
+          "meaning": "唱歌（sing 的過去式）"
+        },
+        {
+          "word": "sings",
+          "pos": "v.",
+          "meaning": "唱歌（sing 的第三人稱單數）"
+        },
+        {
+          "word": "in the tree",
+          "pos": "phr.",
+          "meaning": "在樹上"
+        }
+      ],
+      "grammarNote": "現在進行式：am / is / are + 動詞-ing；複數主詞用 are。"
+    },
+    {
+      "id": 41,
+      "category": "單字字彙",
+      "prompt": "There are twelve ______ in a year.",
+      "options": [
+        "weeks",
+        "days",
+        "hours",
+        "months"
+      ],
+      "answer": 3,
+      "translation": "一年有十二個月。",
+      "explanation": "一年有十二個月 months。一年有 52 週、365 天，不是 12。",
+      "speakText": "There are twelve blank in a year.",
+      "vocabNotes": [
+        {
+          "word": "there",
+          "pos": "adv.",
+          "meaning": "（there is／are）有"
+        },
+        {
+          "word": "are",
+          "pos": "v.",
+          "meaning": "是（主詞是 you、we、they 或複數）"
+        },
+        {
+          "word": "twelve",
+          "pos": "n.",
+          "meaning": "十二"
+        },
+        {
+          "word": "months",
+          "pos": "n.",
+          "meaning": "月份（複數）"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "year",
+          "pos": "n.",
+          "meaning": "年"
+        },
+        {
+          "word": "weeks",
+          "pos": "n.",
+          "meaning": "星期（複數）"
+        },
+        {
+          "word": "days",
+          "pos": "n.",
+          "meaning": "天（複數）"
+        },
+        {
+          "word": "hours",
+          "pos": "n.",
+          "meaning": "小時（複數）"
+        },
+        {
+          "word": "there are",
+          "pos": "phr.",
+          "meaning": "有（複數）"
+        },
+        {
+          "word": "in a year",
+          "pos": "phr.",
+          "meaning": "一年裡"
+        }
+      ],
+      "grammarNote": "There are + 數字 + 複數名詞 表示「有……個……」。"
+    },
+    {
+      "id": 42,
+      "category": "文法句型",
+      "prompt": "This pencil is not mine. It's ______.",
+      "options": [
+        "her",
+        "she",
+        "hers",
+        "she's"
+      ],
+      "answer": 2,
+      "translation": "這枝鉛筆不是我的。是她的。",
+      "explanation": "後面沒有名詞，要用所有格代名詞 hers（她的東西）。",
+      "speakText": "This pencil is not mine. It's blank.",
+      "vocabNotes": [
+        {
+          "word": "this",
+          "pos": "pron.",
+          "meaning": "這個（接單數名詞）"
+        },
+        {
+          "word": "pencil",
+          "pos": "n.",
+          "meaning": "鉛筆"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "not",
+          "pos": "adv.",
+          "meaning": "不"
+        },
+        {
+          "word": "mine",
+          "pos": "pron.",
+          "meaning": "我的（東西）"
+        },
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫"
+        },
+        {
+          "word": "hers",
+          "pos": "pron.",
+          "meaning": "她的（東西）（所有格代名詞）"
+        },
+        {
+          "word": "her",
+          "pos": "pron.",
+          "meaning": "她的（後面接名詞）"
+        },
+        {
+          "word": "she",
+          "pos": "pron.",
+          "meaning": "她"
+        },
+        {
+          "word": "she's",
+          "pos": "phr.",
+          "meaning": "she is 的縮寫，她是"
+        },
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫，它是"
+        }
+      ],
+      "grammarNote": "mine、yours、hers 等所有格代名詞 = 所有格 + 名詞，後面不再接名詞；hers = her pencil。"
+    },
+    {
+      "id": 43,
+      "category": "單字字彙",
+      "prompt": "I use ______ to wash my hair.",
+      "options": [
+        "shampoo",
+        "glue",
+        "ink",
+        "salt"
+      ],
+      "answer": 0,
+      "translation": "我用洗髮精洗頭髮。",
+      "explanation": "洗頭髮要用洗髮精 shampoo。glue 膠水、ink 墨水、salt 鹽都不能洗頭。",
+      "speakText": "I use blank to wash my hair.",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "use",
+          "pos": "v.",
+          "meaning": "使用"
+        },
+        {
+          "word": "shampoo",
+          "pos": "n.",
+          "meaning": "洗髮精"
+        },
+        {
+          "word": "to",
+          "pos": "prep.",
+          "meaning": "到；（不定詞）去做……"
+        },
+        {
+          "word": "wash",
+          "pos": "v.",
+          "meaning": "洗"
+        },
+        {
+          "word": "my",
+          "pos": "pron.",
+          "meaning": "我的"
+        },
+        {
+          "word": "hair",
+          "pos": "n.",
+          "meaning": "頭髮"
+        },
+        {
+          "word": "glue",
+          "pos": "n.",
+          "meaning": "膠水"
+        },
+        {
+          "word": "ink",
+          "pos": "n.",
+          "meaning": "墨水"
+        },
+        {
+          "word": "salt",
+          "pos": "n.",
+          "meaning": "鹽"
+        },
+        {
+          "word": "wash my hair",
+          "pos": "phr.",
+          "meaning": "洗頭髮"
+        }
+      ],
+      "grammarNote": "use + 東西 + to + 原形動詞 表示「用……來做……」。"
+    },
+    {
+      "id": 44,
+      "category": "文法句型",
+      "prompt": "I usually get up ______ seven o'clock.",
+      "options": [
+        "in",
+        "on",
+        "for",
+        "at"
+      ],
+      "answer": 3,
+      "translation": "我通常七點起床。",
+      "explanation": "在幾點鐘用介係詞 at：at seven o'clock。",
+      "speakText": "I usually get up blank seven o'clock.",
+      "vocabNotes": [
+        {
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我"
+        },
+        {
+          "word": "usually",
+          "pos": "adv.",
+          "meaning": "通常"
+        },
+        {
+          "word": "get",
+          "pos": "v.",
+          "meaning": "得到；拿；（get up）起床"
+        },
+        {
+          "word": "up",
+          "pos": "adv.",
+          "meaning": "向上（wake up 醒來）"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在（某時間點、某地點）"
+        },
+        {
+          "word": "seven",
+          "pos": "num.",
+          "meaning": "七"
+        },
+        {
+          "word": "o'clock",
+          "pos": "adv.",
+          "meaning": "……點鐘"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "on",
+          "pos": "prep.",
+          "meaning": "在……上；在（星期幾）"
+        },
+        {
+          "word": "for",
+          "pos": "prep.",
+          "meaning": "為了；因為（thank you for）"
+        },
+        {
+          "word": "get up",
+          "pos": "phr.",
+          "meaning": "起床"
+        },
+        {
+          "word": "seven o'clock",
+          "pos": "phr.",
+          "meaning": "七點鐘"
+        }
+      ],
+      "grammarNote": "at + 時刻；頻率副詞 usually 放在一般動詞前面。"
+    },
+    {
+      "id": 45,
+      "category": "單字字彙",
+      "prompt": "A doctor works in a ______.",
+      "options": [
+        "zoo",
+        "hospital",
+        "farm",
+        "theater"
+      ],
+      "answer": 1,
+      "translation": "醫生在醫院工作。",
+      "explanation": "醫生工作的地方是醫院 hospital。zoo 動物園、farm 農場、theater 劇院。",
+      "speakText": "A doctor works in a blank.",
+      "vocabNotes": [
+        {
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一（個）"
+        },
+        {
+          "word": "doctor",
+          "pos": "n.",
+          "meaning": "醫生"
+        },
+        {
+          "word": "works",
+          "pos": "v.",
+          "meaning": "工作（work 的第三人稱單數）"
+        },
+        {
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在……裡面"
+        },
+        {
+          "word": "hospital",
+          "pos": "n.",
+          "meaning": "醫院"
+        },
+        {
+          "word": "zoo",
+          "pos": "n.",
+          "meaning": "動物園"
+        },
+        {
+          "word": "farm",
+          "pos": "n.",
+          "meaning": "農場"
+        },
+        {
+          "word": "theater",
+          "pos": "n.",
+          "meaning": "劇院"
+        }
+      ],
+      "grammarNote": "A doctor 是第三人稱單數，動詞 work 要加 -s 變 works。"
+    },
+    {
+      "id": 46,
+      "category": "文法句型",
+      "prompt": "How ______ water do you drink every day?",
+      "options": [
+        "many",
+        "long",
+        "old",
+        "much"
+      ],
+      "answer": 3,
+      "translation": "你每天喝多少水？",
+      "explanation": "water 是不可數名詞，問「多少」要用 How much。",
+      "speakText": "How blank water do you drink every day?",
+      "vocabNotes": [
+        {
+          "word": "how",
+          "pos": "adv.",
+          "meaning": "多少；如何"
+        },
+        {
+          "word": "much",
+          "pos": "adj.",
+          "meaning": "多（how much 多少錢）"
+        },
+        {
+          "word": "water",
+          "pos": "n.",
+          "meaning": "水"
+        },
+        {
+          "word": "do",
+          "pos": "aux.",
+          "meaning": "（助動詞，用於問句、否定句）"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "drink",
+          "pos": "v.",
+          "meaning": "喝"
+        },
+        {
+          "word": "every",
+          "pos": "adj.",
+          "meaning": "每一個"
+        },
+        {
+          "word": "day",
+          "pos": "n.",
+          "meaning": "一天；日子"
+        },
+        {
+          "word": "many",
+          "pos": "adj.",
+          "meaning": "許多的（接可數複數名詞）"
+        },
+        {
+          "word": "long",
+          "pos": "adj.",
+          "meaning": "長的"
+        },
+        {
+          "word": "old",
+          "pos": "adj.",
+          "meaning": "老的；……歲的"
+        },
+        {
+          "word": "how much",
+          "pos": "phr.",
+          "meaning": "多少（不可數）"
+        }
+      ],
+      "grammarNote": "How much + 不可數名詞；How many + 可數名詞複數。"
+    },
+    {
+      "id": 47,
+      "category": "單字字彙",
+      "prompt": "Twenty minus eight is ______.",
+      "options": [
+        "twenty",
+        "eight",
+        "twelve",
+        "eighteen"
+      ],
+      "answer": 2,
+      "translation": "二十減八等於十二。",
+      "explanation": "20 − 8 = 12，英文是 twelve。",
+      "speakText": "Twenty minus eight is blank.",
+      "vocabNotes": [
+        {
+          "word": "twenty",
+          "pos": "num.",
+          "meaning": "二十"
+        },
+        {
+          "word": "minus",
+          "pos": "prep.",
+          "meaning": "減"
+        },
+        {
+          "word": "eight",
+          "pos": "n.",
+          "meaning": "八"
+        },
+        {
+          "word": "is",
+          "pos": "v.",
+          "meaning": "是（主詞是 he、she、it 或單數）"
+        },
+        {
+          "word": "twelve",
+          "pos": "n.",
+          "meaning": "十二"
+        },
+        {
+          "word": "eighteen",
+          "pos": "n.",
+          "meaning": "十八"
+        }
+      ],
+      "grammarNote": "數字 + minus + 數字 + is + 答案 表示減法「……減……等於……」。"
+    },
+    {
+      "id": 48,
+      "category": "文法句型",
+      "prompt": "They didn't ______ the bus this morning.",
+      "options": [
+        "took",
+        "takes",
+        "take",
+        "taking"
+      ],
+      "answer": 2,
+      "translation": "他們今天早上沒有搭公車。",
+      "explanation": "didn't 後面一定接原形動詞，所以是 take。",
+      "speakText": "They didn't blank the bus this morning.",
+      "vocabNotes": [
+        {
+          "word": "they",
+          "pos": "pron.",
+          "meaning": "他們；它們"
+        },
+        {
+          "word": "didn't",
+          "pos": "aux.",
+          "meaning": "did not 的縮寫，沒有（過去）"
+        },
+        {
+          "word": "take",
+          "pos": "v.",
+          "meaning": "拍（照）；拿"
+        },
+        {
+          "word": "the",
+          "pos": "art.",
+          "meaning": "這個；那個（特定的）"
+        },
+        {
+          "word": "bus",
+          "pos": "n.",
+          "meaning": "公車"
+        },
+        {
+          "word": "this",
+          "pos": "pron.",
+          "meaning": "這個（接單數名詞）"
+        },
+        {
+          "word": "morning",
+          "pos": "n.",
+          "meaning": "早上"
+        },
+        {
+          "word": "took",
+          "pos": "v.",
+          "meaning": "搭；拿（take 的過去式）"
+        },
+        {
+          "word": "takes",
+          "pos": "v.",
+          "meaning": "搭；拿（take 的第三人稱單數）"
+        },
+        {
+          "word": "taking",
+          "pos": "v.",
+          "meaning": "搭；拿（take 的 -ing 形）"
+        },
+        {
+          "word": "take the bus",
+          "pos": "phr.",
+          "meaning": "搭公車"
+        },
+        {
+          "word": "this morning",
+          "pos": "phr.",
+          "meaning": "今天早上"
+        }
+      ],
+      "grammarNote": "過去式否定：didn't + 原形動詞；take the bus 是「搭公車」。"
+    },
+    {
+      "id": 49,
+      "category": "單字字彙",
+      "prompt": "It's raining. Take an ______ with you.",
+      "options": [
+        "umbrella",
+        "egg",
+        "orange",
+        "ice cream"
+      ],
+      "answer": 0,
+      "translation": "正在下雨。帶一把傘在身上。",
+      "explanation": "下雨要帶傘 umbrella。egg 蛋、orange 柳橙、ice cream 冰淇淋都不能擋雨。",
+      "speakText": "It's raining. Take an blank with you.",
+      "vocabNotes": [
+        {
+          "word": "it's",
+          "pos": "phr.",
+          "meaning": "it is 的縮寫"
+        },
+        {
+          "word": "raining",
+          "pos": "v.",
+          "meaning": "下雨（rain 的 V-ing）"
+        },
+        {
+          "word": "take",
+          "pos": "v.",
+          "meaning": "拍（照）；拿"
+        },
+        {
+          "word": "an",
+          "pos": "art.",
+          "meaning": "一（個）（用在母音音開頭的字前）"
+        },
+        {
+          "word": "umbrella",
+          "pos": "n.",
+          "meaning": "雨傘"
+        },
+        {
+          "word": "with",
+          "pos": "prep.",
+          "meaning": "用（某工具）；和"
+        },
+        {
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你們"
+        },
+        {
+          "word": "egg",
+          "pos": "n.",
+          "meaning": "蛋"
+        },
+        {
+          "word": "orange",
+          "pos": "n.",
+          "meaning": "柳橙"
+        },
+        {
+          "word": "ice",
+          "pos": "n.",
+          "meaning": "冰"
+        },
+        {
+          "word": "cream",
+          "pos": "n.",
+          "meaning": "奶油"
+        },
+        {
+          "word": "ice cream",
+          "pos": "phr.",
+          "meaning": "冰淇淋"
+        },
+        {
+          "word": "with you",
+          "pos": "phr.",
+          "meaning": "隨身；跟你一起"
+        }
+      ],
+      "grammarNote": "It's raining. 用現在進行式說「正在下雨」；Take + 東西 + with you 表示「隨身帶著……」。"
+    },
+    {
+      "id": 50,
+      "category": "文法句型",
+      "prompt": "If it rains tomorrow, we ______ at home.",
+      "options": [
+        "stayed",
+        "stays",
+        "staying",
+        "will stay"
+      ],
+      "answer": 3,
+      "translation": "如果明天下雨，我們會待在家。",
+      "explanation": "If 子句用現在式表示條件，主要子句說明未來結果，用 will + 原形動詞：will stay。",
+      "speakText": "If it rains tomorrow, we blank at home.",
+      "vocabNotes": [
+        {
+          "word": "if",
+          "pos": "conj.",
+          "meaning": "如果"
+        },
+        {
+          "word": "it",
+          "pos": "pron.",
+          "meaning": "它"
+        },
+        {
+          "word": "rains",
+          "pos": "v.",
+          "meaning": "下雨（rain 的第三人稱單數）"
+        },
+        {
+          "word": "tomorrow",
+          "pos": "adv.",
+          "meaning": "明天"
+        },
+        {
+          "word": "we",
+          "pos": "pron.",
+          "meaning": "我們"
+        },
+        {
+          "word": "will",
+          "pos": "aux.",
+          "meaning": "將會（表示未來）"
+        },
+        {
+          "word": "stay",
+          "pos": "v.",
+          "meaning": "停留；待"
+        },
+        {
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在（某時間點、某地點）"
+        },
+        {
+          "word": "home",
+          "pos": "n.",
+          "meaning": "家"
+        },
+        {
+          "word": "stayed",
+          "pos": "v.",
+          "meaning": "待（stay 的過去式）"
+        },
+        {
+          "word": "stays",
+          "pos": "v.",
+          "meaning": "待（stay 的第三人稱單數）"
+        },
+        {
+          "word": "staying",
+          "pos": "v.",
+          "meaning": "待（stay 的 -ing 形）"
+        },
+        {
+          "word": "stay at home",
+          "pos": "phr.",
+          "meaning": "待在家"
+        }
+      ],
+      "grammarNote": "If + 現在式, 主詞 + will + 原形動詞：表示「如果……就會……」。"
+    }
+  ]
+}
